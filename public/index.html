@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Simple Songs 音视频目录</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="app-header"><div class="brand"><span class="record" aria-hidden="true"></span>Brclio <span class="crumb">／ 媒体资料库</span></div></header>
+<main class="app-content">
+  <div class="heading"><h1>Super Simple Songs 音视频目录</h1><p>5 个视频 · 5 个音频 · 3 个分类</p></div>
+  <div class="workspace">
+    <aside aria-label="媒体筛选">
+      <label class="filter-label" for="query">查找媒体</label>
+      <input id="query" type="search" placeholder="搜索标题、分类、仓库" autocomplete="off">
+      <h2 class="filter-label">媒体类型</h2><div class="type-filters" id="types"></div>
+      <label class="filter-label" for="category">内容分类</label><select id="category"><option value="">全部分类</option><option value="Shorts 短片">Shorts 短片</option><option value="字母数字与认知">字母数字与认知</option><option value="经典儿歌与童谣">经典儿歌与童谣</option></select>
+    </aside>
+    <section class="library" aria-label="媒体目录">
+      <div class="list-head"><h2>媒体列表</h2><span id="count" role="status"></span></div>
+      <div id="rows"></div><div id="pagination" aria-label="分页"></div>
+      <noscript><ul class="fallback"><li><a href="/s001/v/mo69C8LdjBM/file.mp4">A Sailor Went To Sea #kidssongs #shorts #supersimplesongs</a> · 视频</li><li><a href="/s001/a/YKuVcz-lfKE-webm/file.webm">Clean Up! #shorts #supersimplesongs #cleanup</a> · 音频</li><li><a href="/s001/a/NFP_RP7Jh5c-m4a/file.m4a">Happy FIFA World Cup 2026! Celebrating with some HSKT! #soccer #football #supersimplesongs</a> · 音频</li><li><a href="/s001/a/NFP_RP7Jh5c-webm/file.webm">Happy FIFA World Cup 2026! Celebrating with some HSKT! #soccer #football #supersimplesongs</a> · 音频</li><li><a href="/s001/v/Zxl_DJjBeVI/file.mp4">Hello Hello! #shorts #kidssongs #supersimplesongs</a> · 视频</li><li><a href="/s001/a/8D4wobaALC8-webm/file.webm">Hello! #kidssongs #shorts #hello #supersimplesongs</a> · 音频</li><li><a href="/s001/a/yfDvm9v5BQE-webm/file.webm">Super Simple Sensory! 🌈 #supersimplesensory #supersimple #sensoryplay</a> · 音频</li><li><a href="/s001/v/9SATf5vDf4M/file.mp4">The Itsy Bitsy Spider | Kids Songs | Super Simple Songs</a> · 视频</li><li><a href="/s001/v/lfoV01lLqLQ/file.mp4">The Alphabet Song | Let&#x27;s Sing | Super Simple Songs</a> · 视频</li><li><a href="/s001/v/Po32PQoPcMI/file.mp4">Days of the Week - Read It! | Kids Songs | Super Simple Songs</a> · 视频</li></ul></noscript>
+    </section>
+  </div>
+</main>
+<dialog id="player" aria-labelledby="player-title">
+  <div class="player-head"><span id="player-meta"></span><button id="close-player" type="button">关闭</button></div>
+  <h2 id="player-title"></h2><div id="screen"></div><p id="player-status" role="status"></p>
+  <div id="player-links"></div>
+</dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+<footer>界面设计 <a href="https://github.com/Brclio/brclio-design-system">Brclio</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></footer>
+<script type="application/json" id="catalog-data">[{"title":"A Sailor Went To Sea #kidssongs #shorts #supersimplesongs","type":"视频","category":"Shorts 短片","url":"/s001/v/mo69C8LdjBM/file.mp4","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"},{"title":"Clean Up! #shorts #supersimplesongs #cleanup","type":"音频","category":"Shorts 短片","url":"/s001/a/YKuVcz-lfKE-webm/file.webm","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"},{"title":"Happy FIFA World Cup 2026! Celebrating with some HSKT! #soccer #football #supersimplesongs","type":"音频","category":"Shorts 短片","url":"/s001/a/NFP_RP7Jh5c-m4a/file.m4a","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"},{"title":"Happy FIFA World Cup 2026! Celebrating with some HSKT! #soccer #football #supersimplesongs","type":"音频","category":"Shorts 短片","url":"/s001/a/NFP_RP7Jh5c-webm/file.webm","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"},{"title":"Hello Hello! #shorts #kidssongs #supersimplesongs","type":"视频","category":"Shorts 短片","url":"/s001/v/Zxl_DJjBeVI/file.mp4","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"},{"title":"Hello! #kidssongs #shorts #hello #supersimplesongs","type":"音频","category":"Shorts 短片","url":"/s001/a/8D4wobaALC8-webm/file.webm","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"},{"title":"Super Simple Sensory! 🌈 #supersimplesensory #supersimple #sensoryplay","type":"音频","category":"Shorts 短片","url":"/s001/a/yfDvm9v5BQE-webm/file.webm","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"},{"title":"The Itsy Bitsy Spider | Kids Songs | Super Simple Songs","type":"视频","category":"Shorts 短片","url":"/s001/v/9SATf5vDf4M/file.mp4","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"},{"title":"The Alphabet Song | Let's Sing | Super Simple Songs","type":"视频","category":"字母数字与认知","url":"/s001/v/lfoV01lLqLQ/file.mp4","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"},{"title":"Days of the Week - Read It! | Kids Songs | Super Simple Songs","type":"视频","category":"经典儿歌与童谣","url":"/s001/v/Po32PQoPcMI/file.mp4","mode":"原文件","repo":"brclio-sss-001","project_url":"https://brclio-sss-001.pages.dev"}]</script>
+<script src="./app.js" defer></script>
+</body>
+</html>
