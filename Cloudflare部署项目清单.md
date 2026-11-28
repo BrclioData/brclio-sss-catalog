@@ -2,8 +2,12 @@
 
 每个媒体项目对应一个私有仓库。生产域名在部署完成后登记。
 
+[总目录项目](https://brclio-sss-catalog.pages.dev/) 提供跨仓库搜索，以及自定义域名可沿用的播放路径。
+
 | 项目 | 生产域名 | 对应仓库 | 部署 ID | 状态 |
 |---|---|---|---|---|
 | brclio-sss-001 | https://brclio-sss-001.pages.dev | brclio-sss-001 | 00c2ea75-6d35-46aa-8787-c7272e41b840 | 已验证 |
 | brclio-sss-002 | https://brclio-sss-002.pages.dev | brclio-sss-002 | a411e87b-e8a6-4d3c-809b-052a53d4e2be | 已验证 |
-| brclio-sss-003 | 待确认 | brclio-sss-003 | — | 准备中 |
+| brclio-sss-003 | https://brclio-sss-003.pages.dev | brclio-sss-003 | e7b25624-e540-4018-ae8a-b453f0918517 | 已验证 |
+| brclio-sss-004 | 待确认 | brclio-sss-004 | — | 待上传 |
+| brclio-sss-005 | 待确认 | brclio-sss-005 | — | 准备中 |
