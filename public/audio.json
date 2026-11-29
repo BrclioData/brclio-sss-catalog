@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "count": 367,
+  "count": 372,
   "total_count": 1006,
-  "pending_count": 639,
+  "pending_count": 634,
   "items": [
     {
       "id": "a/hZcahsDm240-webm",
@@ -5101,6 +5101,48 @@
       "mime_type": "application/vnd.apple.mpegurl"
     },
     {
+      "id": "a/P22-YN-9KI4-webm",
+      "title": "🔴 Caitie's Classroom Live -  Bath Time!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-008",
+      "repo": "brclio-sss-008",
+      "playback_url": "https://brclio-sss-008-aaz.pages.dev/a/P22-YN-9KI4-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-008-aaz.pages.dev/a/P22-YN-9KI4-webm/index.m3u8",
+      "gateway_path": "/s008/a/P22-YN-9KI4-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/UrfHATX2G_w-webm",
+      "title": "🔴 Caitie's Classroom Live -  ⛵️ Will it Sink or Float? ⛵️",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-008",
+      "repo": "brclio-sss-008",
+      "playback_url": "https://brclio-sss-008-aaz.pages.dev/a/UrfHATX2G_w-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-008-aaz.pages.dev/a/UrfHATX2G_w-webm/index.m3u8",
+      "gateway_path": "/s008/a/UrfHATX2G_w-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/gQcS1MxemcA-webm",
+      "title": "🔴 Caitie's Classroom Live - All Request Sing-Along Show!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-008",
+      "repo": "brclio-sss-008",
+      "playback_url": "https://brclio-sss-008-aaz.pages.dev/a/gQcS1MxemcA-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-008-aaz.pages.dev/a/gQcS1MxemcA-webm/index.m3u8",
+      "gateway_path": "/s008/a/gQcS1MxemcA-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
       "id": "a/M_6Ke2pLSSg-m4a",
       "title": "🔴 Caitie's Classroom Live - Dance!",
       "category": "直播与回放",
@@ -5112,6 +5154,34 @@
       "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/M_6Ke2pLSSg-m4a/index.m3u8",
       "gateway_path": "/s007/a/M_6Ke2pLSSg-m4a/index.m3u8",
       "source_format": "m4a",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/Qoi5pkwiG1g-webm",
+      "title": "🔴 Caitie's Classroom Live - 🍪🍪  Cookies! 🍪🍪",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-008",
+      "repo": "brclio-sss-008",
+      "playback_url": "https://brclio-sss-008-aaz.pages.dev/a/Qoi5pkwiG1g-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-008-aaz.pages.dev/a/Qoi5pkwiG1g-webm/index.m3u8",
+      "gateway_path": "/s008/a/Qoi5pkwiG1g-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/d7RJPInzWfY-webm",
+      "title": "🔴 Caitie's Classroom Live - 🎄 Merry Christmas! 🎄",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-008",
+      "repo": "brclio-sss-008",
+      "playback_url": "https://brclio-sss-008-aaz.pages.dev/a/d7RJPInzWfY-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-008-aaz.pages.dev/a/d7RJPInzWfY-webm/index.m3u8",
+      "gateway_path": "/s008/a/d7RJPInzWfY-webm/index.m3u8",
+      "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl"
     },
     {
@@ -5363,36 +5433,6 @@
     {
       "id": "a/Vx2mtwlKN_E-webm",
       "title": "🔴 Brush Your Teeth! Live with Caitie on Super Simple Songs!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/P22-YN-9KI4-webm",
-      "title": "🔴 Caitie's Classroom Live -  Bath Time!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/UrfHATX2G_w-webm",
-      "title": "🔴 Caitie's Classroom Live -  ⛵️ Will it Sink or Float? ⛵️",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/gQcS1MxemcA-webm",
-      "title": "🔴 Caitie's Classroom Live - All Request Sing-Along Show!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/Qoi5pkwiG1g-webm",
-      "title": "🔴 Caitie's Classroom Live - 🍪🍪  Cookies! 🍪🍪",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/d7RJPInzWfY-webm",
-      "title": "🔴 Caitie's Classroom Live - 🎄 Merry Christmas! 🎄",
       "category": "直播与回放",
       "source_format": "webm"
     },
