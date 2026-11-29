@@ -1,5 +1,5 @@
 {
-  "count": 722,
+  "count": 732,
   "total_count": 2007,
   "items": [
     {
@@ -8665,6 +8665,126 @@
       "playback_url": "https://brclio-sss-006-82e.pages.dev/v/M_6Ke2pLSSg/index.m3u8",
       "pages_url": "https://brclio-sss-006-82e.pages.dev/v/M_6Ke2pLSSg/index.m3u8",
       "gateway_path": "/s006/v/M_6Ke2pLSSg/index.m3u8"
+    },
+    {
+      "id": "a/M_6Ke2pLSSg-m4a",
+      "title": "🔴 Caitie's Classroom Live - Dance!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/M_6Ke2pLSSg-m4a/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/M_6Ke2pLSSg-m4a/index.m3u8",
+      "gateway_path": "/s007/a/M_6Ke2pLSSg-m4a/index.m3u8"
+    },
+    {
+      "id": "v/oYm_6SMGHc8",
+      "title": "🔴 Super Simple Songs - Caitie's Classroom Live - Bedtime!",
+      "category": "直播与回放",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/v/oYm_6SMGHc8/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/v/oYm_6SMGHc8/index.m3u8",
+      "gateway_path": "/s007/v/oYm_6SMGHc8/index.m3u8"
+    },
+    {
+      "id": "a/oYm_6SMGHc8-m4a",
+      "title": "🔴 Super Simple Songs - Caitie's Classroom Live - Bedtime!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/oYm_6SMGHc8-m4a/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/oYm_6SMGHc8-m4a/index.m3u8",
+      "gateway_path": "/s007/a/oYm_6SMGHc8-m4a/index.m3u8"
+    },
+    {
+      "id": "v/_tkJmLh2E7M",
+      "title": "Super Simple Songs - Caitie's Classroom Live - Music!",
+      "category": "直播与回放",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/v/_tkJmLh2E7M/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/v/_tkJmLh2E7M/index.m3u8",
+      "gateway_path": "/s007/v/_tkJmLh2E7M/index.m3u8"
+    },
+    {
+      "id": "a/_tkJmLh2E7M-webm",
+      "title": "Super Simple Songs - Caitie's Classroom Live - Music!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/_tkJmLh2E7M-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/_tkJmLh2E7M-webm/index.m3u8",
+      "gateway_path": "/s007/a/_tkJmLh2E7M-webm/index.m3u8"
+    },
+    {
+      "id": "v/TLE0Ogws8eY",
+      "title": "Super Simple Songs - Caitie's Classroom Live - Magnets!",
+      "category": "直播与回放",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/v/TLE0Ogws8eY/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/v/TLE0Ogws8eY/index.m3u8",
+      "gateway_path": "/s007/v/TLE0Ogws8eY/index.m3u8"
+    },
+    {
+      "id": "a/TLE0Ogws8eY-webm",
+      "title": "Super Simple Songs - Caitie's Classroom Live - Magnets!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/TLE0Ogws8eY-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/TLE0Ogws8eY-webm/index.m3u8",
+      "gateway_path": "/s007/a/TLE0Ogws8eY-webm/index.m3u8"
+    },
+    {
+      "id": "v/pzAOeR7GYkY",
+      "title": "Caitie's Classroom - LIVE - Pirates!",
+      "category": "直播与回放",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/v/pzAOeR7GYkY/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/v/pzAOeR7GYkY/index.m3u8",
+      "gateway_path": "/s007/v/pzAOeR7GYkY/index.m3u8"
+    },
+    {
+      "id": "a/pzAOeR7GYkY-webm",
+      "title": "Caitie's Classroom - LIVE - Pirates!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/pzAOeR7GYkY-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/pzAOeR7GYkY-webm/index.m3u8",
+      "gateway_path": "/s007/a/pzAOeR7GYkY-webm/index.m3u8"
+    },
+    {
+      "id": "v/d7RJPInzWfY",
+      "title": "🔴 Caitie's Classroom Live - 🎄 Merry Christmas! 🎄",
+      "category": "直播与回放",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/v/d7RJPInzWfY/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/v/d7RJPInzWfY/index.m3u8",
+      "gateway_path": "/s007/v/d7RJPInzWfY/index.m3u8"
     }
   ]
 }

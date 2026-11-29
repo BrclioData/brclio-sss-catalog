@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "count": 362,
+  "count": 367,
   "total_count": 1006,
-  "pending_count": 644,
+  "pending_count": 639,
   "items": [
     {
       "id": "a/hZcahsDm240-webm",
@@ -5017,6 +5017,20 @@
       "mime_type": "audio/webm"
     },
     {
+      "id": "a/pzAOeR7GYkY-webm",
+      "title": "Caitie's Classroom - LIVE - Pirates!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/pzAOeR7GYkY-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/pzAOeR7GYkY-webm/index.m3u8",
+      "gateway_path": "/s007/a/pzAOeR7GYkY-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
       "id": "a/Y_6etIwU9Wo-webm",
       "title": "Caitie's Classroom Live - Butterflies!",
       "category": "直播与回放",
@@ -5045,6 +5059,34 @@
       "mime_type": "application/vnd.apple.mpegurl"
     },
     {
+      "id": "a/TLE0Ogws8eY-webm",
+      "title": "Super Simple Songs - Caitie's Classroom Live - Magnets!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/TLE0Ogws8eY-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/TLE0Ogws8eY-webm/index.m3u8",
+      "gateway_path": "/s007/a/TLE0Ogws8eY-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/_tkJmLh2E7M-webm",
+      "title": "Super Simple Songs - Caitie's Classroom Live - Music!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/_tkJmLh2E7M-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/_tkJmLh2E7M-webm/index.m3u8",
+      "gateway_path": "/s007/a/_tkJmLh2E7M-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
       "id": "a/YaL2UbwsA94-webm",
       "title": "🔴 Caitie's Classroom - Special Wiggles Week Sing-Along!",
       "category": "直播与回放",
@@ -5056,6 +5098,34 @@
       "pages_url": "https://brclio-sss-002-git.pages.dev/a/YaL2UbwsA94-webm/index.m3u8",
       "gateway_path": "/s002/a/YaL2UbwsA94-webm/index.m3u8",
       "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/M_6Ke2pLSSg-m4a",
+      "title": "🔴 Caitie's Classroom Live - Dance!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/M_6Ke2pLSSg-m4a/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/M_6Ke2pLSSg-m4a/index.m3u8",
+      "gateway_path": "/s007/a/M_6Ke2pLSSg-m4a/index.m3u8",
+      "source_format": "m4a",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/oYm_6SMGHc8-m4a",
+      "title": "🔴 Super Simple Songs - Caitie's Classroom Live - Bedtime!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-007",
+      "repo": "brclio-sss-007",
+      "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/oYm_6SMGHc8-m4a/index.m3u8",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/oYm_6SMGHc8-m4a/index.m3u8",
+      "gateway_path": "/s007/a/oYm_6SMGHc8-m4a/index.m3u8",
+      "source_format": "m4a",
       "mime_type": "application/vnd.apple.mpegurl"
     },
     {
@@ -5077,12 +5147,6 @@
     {
       "id": "a/cn8xAgJgpmw-webm",
       "title": "BINGO & Old MacDonald | Super Simple Songs for Kids LIVE!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/pzAOeR7GYkY-webm",
-      "title": "Caitie's Classroom - LIVE - Pirates!",
       "category": "直播与回放",
       "source_format": "webm"
     },
@@ -5237,18 +5301,6 @@
       "source_format": "webm"
     },
     {
-      "id": "a/TLE0Ogws8eY-webm",
-      "title": "Super Simple Songs - Caitie's Classroom Live - Magnets!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/_tkJmLh2E7M-webm",
-      "title": "Super Simple Songs - Caitie's Classroom Live - Music!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
       "id": "a/w0cpepQbeKM-webm",
       "title": "Super Simple Songs - Caitie's Classroom Live - 🎃🎃 Halloween! 🎃🎃",
       "category": "直播与回放",
@@ -5333,12 +5385,6 @@
       "source_format": "webm"
     },
     {
-      "id": "a/M_6Ke2pLSSg-m4a",
-      "title": "🔴 Caitie's Classroom Live - Dance!",
-      "category": "直播与回放",
-      "source_format": "m4a"
-    },
-    {
       "id": "a/Qoi5pkwiG1g-webm",
       "title": "🔴 Caitie's Classroom Live - 🍪🍪  Cookies! 🍪🍪",
       "category": "直播与回放",
@@ -5373,12 +5419,6 @@
       "title": "🔴 Rock Scissors Paper #1 Live with Caitie from Super Simple Songs",
       "category": "直播与回放",
       "source_format": "webm"
-    },
-    {
-      "id": "a/oYm_6SMGHc8-m4a",
-      "title": "🔴 Super Simple Songs - Caitie's Classroom Live - Bedtime!",
-      "category": "直播与回放",
-      "source_format": "m4a"
     },
     {
       "id": "a/W7RFMk4dpOk-webm",
