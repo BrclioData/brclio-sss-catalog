@@ -4,6 +4,8 @@
 
 [总目录项目](https://brclio-sss-catalog-git.pages.dev/) 提供跨仓库搜索，以及自定义域名可沿用的播放路径。
 
+Cloudflare 返回 `HTTP 400 8000027`，账号的 Pages 项目数量已达上限。现有项目继续部署和核验。新项目将于北京时间 2026-12-01 10:40 尝试创建一次。
+
 | 项目 | 生产网址 | GitHub 来源与分支 | 生产部署的 Git SHA | 部署 ID | 状态 |
 |---|---|---|---|---|---|
 | brclio-sss-catalog-git（总目录） | [https://brclio-sss-catalog-git.pages.dev](https://brclio-sss-catalog-git.pages.dev/) | [BrclioData/brclio-sss-catalog · main](https://github.com/BrclioData/brclio-sss-catalog/tree/main) | [查看 main 提交](https://github.com/BrclioData/brclio-sss-catalog/commits/main/) | [查看生产部署](https://dash.cloudflare.com/f8f21d45f3ac2dbc394c0b50fd776799/pages/view/brclio-sss-catalog-git) | 总目录版本由生产部署记录提供 |
@@ -26,5 +28,6 @@
 | brclio-sss-017 | — | [BrclioData/brclio-sss-017 · main](https://github.com/BrclioData/brclio-sss-017/tree/main) | — | — | GitHub 已核验，待部署 |
 | brclio-sss-018 | — | [BrclioData/brclio-sss-018 · main](https://github.com/BrclioData/brclio-sss-018/tree/main) | — | — | GitHub 已核验，待部署 |
 | brclio-sss-019 | [https://brclio-sss-019.pages.dev](https://brclio-sss-019.pages.dev/) | [BrclioData/brclio-sss-019 · main](https://github.com/BrclioData/brclio-sss-019/tree/main) | [a82ba91691a7c0a558dcdacf0a133d108edb5bc3](https://github.com/BrclioData/brclio-sss-019/commit/a82ba91691a7c0a558dcdacf0a133d108edb5bc3) | 10e7e767-47be-432a-b54b-91cd561c122c | 已验证 |
-| brclio-sss-020 | [https://brclio-sss-020.pages.dev](https://brclio-sss-020.pages.dev/) | [BrclioData/brclio-sss-020 · main](https://github.com/BrclioData/brclio-sss-020/tree/main) | [8de31f8bc624cdd699da6939f0f4158315f06921](https://github.com/BrclioData/brclio-sss-020/commit/8de31f8bc624cdd699da6939f0f4158315f06921) | b7114f82-8192-4996-a5da-c4b057404ae8 | 已部署，核验中 |
-| brclio-sss-021 | — | [BrclioData/brclio-sss-021 · main](https://github.com/BrclioData/brclio-sss-021/tree/main) | — | — | 待上传 |
+| brclio-sss-020 | [https://brclio-sss-020.pages.dev](https://brclio-sss-020.pages.dev/) | [BrclioData/brclio-sss-020 · main](https://github.com/BrclioData/brclio-sss-020/tree/main) | [8de31f8bc624cdd699da6939f0f4158315f06921](https://github.com/BrclioData/brclio-sss-020/commit/8de31f8bc624cdd699da6939f0f4158315f06921) | b7114f82-8192-4996-a5da-c4b057404ae8 | 已验证 |
+| brclio-sss-021 | — | [BrclioData/brclio-sss-021 · main](https://github.com/BrclioData/brclio-sss-021/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-022 | — | [BrclioData/brclio-sss-022 · main](https://github.com/BrclioData/brclio-sss-022/tree/main) | — | — | 待上传 |

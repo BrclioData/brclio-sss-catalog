@@ -1,6 +1,6 @@
 # Super Simple Songs 音视频部署目录
 
-当前目录收录 1325 个已验证的播放入口，分布在 13 个媒体仓库中。
+当前目录收录 1390 个已验证的播放入口，分布在 14 个媒体仓库中。
 
 中央目录由 Cloudflare Pages 项目 `brclio-sss-catalog-git` 跟踪本仓库的 `main` 分支。推送到 `main` 后，Cloudflare 会自动发布 `public/`。[打开目录首页](https://brclio-sss-catalog-git.pages.dev/) · [音视频 JSON](https://brclio-sss-catalog-git.pages.dev/index.json) · [纯音频目录](https://brclio-sss-catalog-git.pages.dev/audio/) · [播放器导入用音频 JSON](https://brclio-sss-catalog-git.pages.dev/audio.json)
 
@@ -23,6 +23,8 @@
 ## 批量导入音频
 
 `/audio.json` 覆盖 1,006 个音频文件。播放器读取 `items[].playback_url`，按 `id` 新增或更新曲目。HLS 曲目提供 M3U8 播放链接，`mime_type` 为 `application/vnd.apple.mpegurl`。已可播放的曲目在 `items` 中，待上线曲目在 `pending` 中，两者合计等于 `total_count`。
+
+浏览器和 Node.js 可以直接用 `fetch` 读取 JSON。Python 后端使用 `urllib` 时，请将 HTTP 请求头 `User-Agent` 设为播放器自己的名称和版本，例如 `BrclioPlayer/1.0`。Cloudflare 会对默认的 `Python-urllib` 客户端返回 HTTP 403。
 
 ## 切换自定义域名
 
