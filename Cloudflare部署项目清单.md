@@ -4,23 +4,24 @@
 
 [总目录项目](https://brclio-sss-catalog-git.pages.dev/) 提供跨仓库搜索，以及自定义域名可沿用的播放路径。
 
-| 项目 | 生产域名 | 对应仓库 | 部署 ID | 状态 |
-|---|---|---|---|---|
-| brclio-sss-001-git | https://brclio-sss-001-git.pages.dev | brclio-sss-001 | f338127b-4899-41dc-9dd7-7a648593dc51 | 已验证 |
-| brclio-sss-002-git | https://brclio-sss-002-git.pages.dev | brclio-sss-002 | 2f30d295-cb98-41f4-8ebd-d674ede61f69 | 已部署，核验中 |
-| brclio-sss-003 | 待确认 | brclio-sss-003 | — | 待上传 |
-| brclio-sss-004 | 待确认 | brclio-sss-004 | — | 待上传 |
-| brclio-sss-005 | 待确认 | brclio-sss-005 | — | 待上传 |
-| brclio-sss-006 | 待确认 | brclio-sss-006 | — | 待上传 |
-| brclio-sss-007 | 待确认 | brclio-sss-007 | — | 待上传 |
-| brclio-sss-008 | 待确认 | brclio-sss-008 | — | 待上传 |
-| brclio-sss-009 | 待确认 | brclio-sss-009 | — | 待上传 |
-| brclio-sss-010 | 待确认 | brclio-sss-010 | — | 待上传 |
-| brclio-sss-011 | 待确认 | brclio-sss-011 | — | 待上传 |
-| brclio-sss-012 | 待确认 | brclio-sss-012 | — | 待上传 |
-| brclio-sss-013 | 待确认 | brclio-sss-013 | — | 待上传 |
-| brclio-sss-014 | 待确认 | brclio-sss-014 | — | 待上传 |
-| brclio-sss-015 | 待确认 | brclio-sss-015 | — | 待上传 |
-| brclio-sss-016 | 待确认 | brclio-sss-016 | — | 待上传 |
-| brclio-sss-017 | 待确认 | brclio-sss-017 | — | 待上传 |
-| brclio-sss-018 | 待确认 | brclio-sss-018 | — | 准备中 |
+| 项目 | 生产网址 | GitHub 来源与分支 | 生产部署的 Git SHA | 部署 ID | 状态 |
+|---|---|---|---|---|---|
+| brclio-sss-catalog-git（总目录） | [https://brclio-sss-catalog-git.pages.dev](https://brclio-sss-catalog-git.pages.dev/) | [BrclioData/brclio-sss-catalog · main](https://github.com/BrclioData/brclio-sss-catalog/tree/main) | [查看 main 提交](https://github.com/BrclioData/brclio-sss-catalog/commits/main/) | [查看生产部署](https://dash.cloudflare.com/f8f21d45f3ac2dbc394c0b50fd776799/pages/view/brclio-sss-catalog-git) | 总目录版本由生产部署记录提供 |
+| brclio-sss-001-git | [https://brclio-sss-001-git.pages.dev](https://brclio-sss-001-git.pages.dev/) | [BrclioData/brclio-sss-001 · main](https://github.com/BrclioData/brclio-sss-001/tree/main) | [276fd79fb50d8400848f9b6465805f484f949efc](https://github.com/BrclioData/brclio-sss-001/commit/276fd79fb50d8400848f9b6465805f484f949efc) | f338127b-4899-41dc-9dd7-7a648593dc51 | 已验证 |
+| brclio-sss-002-git | [https://brclio-sss-002-git.pages.dev](https://brclio-sss-002-git.pages.dev/) | [BrclioData/brclio-sss-002 · main](https://github.com/BrclioData/brclio-sss-002/tree/main) | [704ce549ebe06f8c3f87d95e918bd7dce569f524](https://github.com/BrclioData/brclio-sss-002/commit/704ce549ebe06f8c3f87d95e918bd7dce569f524) | 2f30d295-cb98-41f4-8ebd-d674ede61f69 | 已验证 |
+| brclio-sss-003-git | — | [BrclioData/brclio-sss-003 · main](https://github.com/BrclioData/brclio-sss-003/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-004 | — | [BrclioData/brclio-sss-004 · main](https://github.com/BrclioData/brclio-sss-004/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-005 | — | [BrclioData/brclio-sss-005 · main](https://github.com/BrclioData/brclio-sss-005/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-006 | — | [BrclioData/brclio-sss-006 · main](https://github.com/BrclioData/brclio-sss-006/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-007 | — | [BrclioData/brclio-sss-007 · main](https://github.com/BrclioData/brclio-sss-007/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-008 | — | [BrclioData/brclio-sss-008 · main](https://github.com/BrclioData/brclio-sss-008/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-009 | — | [BrclioData/brclio-sss-009 · main](https://github.com/BrclioData/brclio-sss-009/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-010 | — | [BrclioData/brclio-sss-010 · main](https://github.com/BrclioData/brclio-sss-010/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-011 | — | [BrclioData/brclio-sss-011 · main](https://github.com/BrclioData/brclio-sss-011/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-012 | — | [BrclioData/brclio-sss-012 · main](https://github.com/BrclioData/brclio-sss-012/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-013 | — | [BrclioData/brclio-sss-013 · main](https://github.com/BrclioData/brclio-sss-013/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-014 | — | [BrclioData/brclio-sss-014 · main](https://github.com/BrclioData/brclio-sss-014/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-015 | — | [BrclioData/brclio-sss-015 · main](https://github.com/BrclioData/brclio-sss-015/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-016 | — | [BrclioData/brclio-sss-016 · main](https://github.com/BrclioData/brclio-sss-016/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-017 | — | [BrclioData/brclio-sss-017 · main](https://github.com/BrclioData/brclio-sss-017/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-018 | — | [BrclioData/brclio-sss-018 · main](https://github.com/BrclioData/brclio-sss-018/tree/main) | — | — | 准备中 |
