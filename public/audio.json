@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "count": 547,
+  "count": 553,
   "total_count": 1006,
-  "pending_count": 459,
+  "pending_count": 453,
   "items": [
     {
       "id": "a/hZcahsDm240-webm",
@@ -5031,6 +5031,20 @@
       "mime_type": "application/vnd.apple.mpegurl"
     },
     {
+      "id": "a/PAfLsAfTWRQ-webm",
+      "title": "Caitie's Classroom Live -  🐜🐜 Ants! 🐜🐜",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-009",
+      "repo": "brclio-sss-009",
+      "playback_url": "https://brclio-sss-009-7yn.pages.dev/a/PAfLsAfTWRQ-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-009-7yn.pages.dev/a/PAfLsAfTWRQ-webm/index.m3u8",
+      "gateway_path": "/s009/a/PAfLsAfTWRQ-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
       "id": "a/Y_6etIwU9Wo-webm",
       "title": "Caitie's Classroom Live - Butterflies!",
       "category": "直播与回放",
@@ -5045,6 +5059,20 @@
       "mime_type": "audio/webm"
     },
     {
+      "id": "a/MbKxYtmLmY4-webm",
+      "title": "Caitie's Classroom Live - Construction!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-009",
+      "repo": "brclio-sss-009",
+      "playback_url": "https://brclio-sss-009-7yn.pages.dev/a/MbKxYtmLmY4-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-009-7yn.pages.dev/a/MbKxYtmLmY4-webm/index.m3u8",
+      "gateway_path": "/s009/a/MbKxYtmLmY4-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
       "id": "a/8ER33r-s_mE-webm",
       "title": "Caitie's Classroom Live - PETS!",
       "category": "直播与回放",
@@ -5055,6 +5083,20 @@
       "playback_url": "https://brclio-sss-006-82e.pages.dev/a/8ER33r-s_mE-webm/index.m3u8",
       "pages_url": "https://brclio-sss-006-82e.pages.dev/a/8ER33r-s_mE-webm/index.m3u8",
       "gateway_path": "/s006/a/8ER33r-s_mE-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/hU1a1QNghgw-webm",
+      "title": "Caitie's Classroom Live - Thanksgiving!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-009",
+      "repo": "brclio-sss-009",
+      "playback_url": "https://brclio-sss-009-7yn.pages.dev/a/hU1a1QNghgw-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-009-7yn.pages.dev/a/hU1a1QNghgw-webm/index.m3u8",
+      "gateway_path": "/s009/a/hU1a1QNghgw-webm/index.m3u8",
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl"
     },
@@ -5083,6 +5125,48 @@
       "playback_url": "https://brclio-sss-007-b6n.pages.dev/a/_tkJmLh2E7M-webm/index.m3u8",
       "pages_url": "https://brclio-sss-007-b6n.pages.dev/a/_tkJmLh2E7M-webm/index.m3u8",
       "gateway_path": "/s007/a/_tkJmLh2E7M-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/w0cpepQbeKM-webm",
+      "title": "Super Simple Songs - Caitie's Classroom Live - 🎃🎃 Halloween! 🎃🎃",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-009",
+      "repo": "brclio-sss-009",
+      "playback_url": "https://brclio-sss-009-7yn.pages.dev/a/w0cpepQbeKM-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-009-7yn.pages.dev/a/w0cpepQbeKM-webm/index.m3u8",
+      "gateway_path": "/s009/a/w0cpepQbeKM-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/XHFGhqeg9h0-webm",
+      "title": "🍁🍂 Caitie's Classroom Live - Fall! 🍂🍁",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-009",
+      "repo": "brclio-sss-009",
+      "playback_url": "https://brclio-sss-009-7yn.pages.dev/a/XHFGhqeg9h0-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-009-7yn.pages.dev/a/XHFGhqeg9h0-webm/index.m3u8",
+      "gateway_path": "/s009/a/XHFGhqeg9h0-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/X1eGD2u300Y-webm",
+      "title": "🍎🍎 Caitie's Classroom Live - Apples! 🍎🍎",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-009",
+      "repo": "brclio-sss-009",
+      "playback_url": "https://brclio-sss-009-7yn.pages.dev/a/X1eGD2u300Y-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-009-7yn.pages.dev/a/X1eGD2u300Y-webm/index.m3u8",
+      "gateway_path": "/s009/a/X1eGD2u300Y-webm/index.m3u8",
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl"
     },
@@ -7671,12 +7755,6 @@
       "source_format": "webm"
     },
     {
-      "id": "a/PAfLsAfTWRQ-webm",
-      "title": "Caitie's Classroom Live -  🐜🐜 Ants! 🐜🐜",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
       "id": "a/9pvd6YdoXc4-webm",
       "title": "Caitie's Classroom Live - A Snowy Adventure!",
       "category": "直播与回放",
@@ -7727,12 +7805,6 @@
     {
       "id": "a/7HeCk3QZGj8-webm",
       "title": "Caitie's Classroom Live - Colors!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/MbKxYtmLmY4-webm",
-      "title": "Caitie's Classroom Live - Construction!",
       "category": "直播与回放",
       "source_format": "webm"
     },
@@ -7797,12 +7869,6 @@
       "source_format": "webm"
     },
     {
-      "id": "a/hU1a1QNghgw-webm",
-      "title": "Caitie's Classroom Live - Thanksgiving!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
       "id": "a/nsSVO6EEyfs-webm",
       "title": "Come sing-along LIVE with Caitie! 10 In The Bed & 10 Little Sailboats",
       "category": "直播与回放",
@@ -7817,24 +7883,6 @@
     {
       "id": "a/hts1LHcHCvA-webm",
       "title": "Sing-along live with Caitie! Today YOU vote for which song you want to sing!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/w0cpepQbeKM-webm",
-      "title": "Super Simple Songs - Caitie's Classroom Live - 🎃🎃 Halloween! 🎃🎃",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/XHFGhqeg9h0-webm",
-      "title": "🍁🍂 Caitie's Classroom Live - Fall! 🍂🍁",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/X1eGD2u300Y-webm",
-      "title": "🍎🍎 Caitie's Classroom Live - Apples! 🍎🍎",
       "category": "直播与回放",
       "source_format": "webm"
     },
