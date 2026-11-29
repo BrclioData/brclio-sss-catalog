@@ -1,3 +1,8 @@
 /index.json
   Access-Control-Allow-Origin: *
   Cache-Control: no-cache
+/audio.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-cache
+/audio/
+  Cache-Control: no-cache

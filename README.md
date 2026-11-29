@@ -2,7 +2,7 @@
 
 当前目录收录 687 个已验证的播放入口，分布在 4 个媒体仓库中。
 
-中央目录由 Cloudflare Pages 项目 `brclio-sss-catalog-git` 跟踪本仓库的 `main` 分支。推送到 `main` 后，Cloudflare 会自动发布 `public/`。[打开目录首页](https://brclio-sss-catalog-git.pages.dev/) · [读取 JSON 索引](https://brclio-sss-catalog-git.pages.dev/index.json)
+中央目录由 Cloudflare Pages 项目 `brclio-sss-catalog-git` 跟踪本仓库的 `main` 分支。推送到 `main` 后，Cloudflare 会自动发布 `public/`。[打开目录首页](https://brclio-sss-catalog-git.pages.dev/) · [音视频 JSON](https://brclio-sss-catalog-git.pages.dev/index.json) · [纯音频目录](https://brclio-sss-catalog-git.pages.dev/audio/) · [播放器导入用音频 JSON](https://brclio-sss-catalog-git.pages.dev/audio.json)
 
 | 文件 | 内容 |
 | --- | --- |
@@ -12,10 +12,16 @@
 | [Cloudflare部署项目清单.md](Cloudflare部署项目清单.md) | 项目、生产域名和部署状态 |
 | [public/index.html](public/index.html) | 公开可搜索的音视频目录首页 |
 | [public/index.json](public/index.json) | 已验证媒体编号、播放地址和统一入口路径 |
+| [public/audio/index.html](public/audio/index.html) | 纯音频目录及在线播放 |
+| [public/audio.json](public/audio.json) | 可供播放器或 AI 批量导入的音频清单 |
 
 ## 播放链接
 
 公开索引中的 `playback_url` 是当前播放链接。完成自定义域名校验的条目使用该域名，其余条目使用对应的 Pages 地址。`pages_url` 始终保留媒体分片项目的完整原始播放地址。`gateway_path` 是目录网页同源使用的相对入口，如 `/s001/v/作品编号/file.mp4`。HLS 条目的入口为 `index.m3u8`。
+
+## 批量导入音频
+
+`/audio.json` 覆盖 1,006 个音频文件。播放器读取 `items[].playback_url`，按 `id` 新增或更新曲目。HLS 曲目提供 M3U8 播放链接，`mime_type` 为 `application/vnd.apple.mpegurl`。已可播放的曲目在 `items` 中，待上线曲目在 `pending` 中，两者合计等于 `total_count`。
 
 ## 切换自定义域名
 
