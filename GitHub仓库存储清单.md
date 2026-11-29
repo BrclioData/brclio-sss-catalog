@@ -2,10 +2,12 @@
 
 组织 BrclioData。每个仓库的媒体体积上限为 4.2 GB（十进制），每个仓库根目录的 media.json 提供逐文件对应关系。
 
+[总目录仓库](https://github.com/BrclioData/brclio-sss-catalog) 保存三份 Markdown、CSV 和可搜索的目录首页。
+
 | 仓库 | 私有仓库地址 | 媒体数 | 媒体字节 | 媒体文件及分片数 | 提交 SHA | 状态 |
 |---|---|---|---|---|---|---|
 | brclio-sss-001 | https://github.com/BrclioData/brclio-sss-001 | 10 | 9728628 | 10 | 34416c5ad4422875e89e6d803b13ae2758862967 | 已验证 |
-| brclio-sss-002 | 待确认 | 73 | 295329496 | 147 | — | 待上传 |
+| brclio-sss-002 | https://github.com/BrclioData/brclio-sss-002 | 73 | 295329496 | 147 | 69d7bb8b73759eb206eae4946a3a56d4195cabc1 | 已验证 |
 | brclio-sss-003 | 待确认 | 397 | 4197917475 | 1026 | — | 待上传 |
 | brclio-sss-004 | 待确认 | 207 | 4195929356 | 962 | — | 待上传 |
 | brclio-sss-005 | 待确认 | 28 | 3671094509 | 2658 | — | 待上传 |
