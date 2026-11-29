@@ -31,4 +31,6 @@ Cloudflare 返回 `HTTP 400 8000027`，账号的 Pages 项目数量已达上限�
 | brclio-sss-020 | [https://brclio-sss-020.pages.dev](https://brclio-sss-020.pages.dev/) | [BrclioData/brclio-sss-020 · main](https://github.com/BrclioData/brclio-sss-020/tree/main) | [8de31f8bc624cdd699da6939f0f4158315f06921](https://github.com/BrclioData/brclio-sss-020/commit/8de31f8bc624cdd699da6939f0f4158315f06921) | b7114f82-8192-4996-a5da-c4b057404ae8 | 已验证 |
 | brclio-sss-021 | — | [BrclioData/brclio-sss-021 · main](https://github.com/BrclioData/brclio-sss-021/tree/main) | — | — | GitHub 已核验，待部署 |
 | brclio-sss-022 | — | [BrclioData/brclio-sss-022 · main](https://github.com/BrclioData/brclio-sss-022/tree/main) | — | — | GitHub 已核验，待部署 |
-| brclio-sss-023 | — | [BrclioData/brclio-sss-023 · main](https://github.com/BrclioData/brclio-sss-023/tree/main) | — | — | 准备中 |
+| brclio-sss-023 | — | [BrclioData/brclio-sss-023 · main](https://github.com/BrclioData/brclio-sss-023/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-024 | — | [BrclioData/brclio-sss-024 · main](https://github.com/BrclioData/brclio-sss-024/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-025 | — | [BrclioData/brclio-sss-025 · main](https://github.com/BrclioData/brclio-sss-025/tree/main) | — | — | 准备中 |

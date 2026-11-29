@@ -28,8 +28,8 @@
 | brclio-sss-020 | [brclio-sss-020](https://github.com/BrclioData/brclio-sss-020) | 65 | 4174453561 | 6167 | [8de31f8bc624cdd699da6939f0f4158315f06921](https://github.com/BrclioData/brclio-sss-020/commit/8de31f8bc624cdd699da6939f0f4158315f06921) | 媒体及 Git 提交已核验 |
 | brclio-sss-021 | [brclio-sss-021](https://github.com/BrclioData/brclio-sss-021) | 67 | 4174962541 | 6408 | [427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa](https://github.com/BrclioData/brclio-sss-021/commit/427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa) | 媒体及 Git 提交已核验 |
 | brclio-sss-022 | [brclio-sss-022](https://github.com/BrclioData/brclio-sss-022) | 53 | 4151327974 | 6343 | [20ef7bdd6473219265a9c1dfb14ea2555a1263f2](https://github.com/BrclioData/brclio-sss-022/commit/20ef7bdd6473219265a9c1dfb14ea2555a1263f2) | 媒体及 Git 提交已核验 |
-| brclio-sss-023 | [brclio-sss-023](https://github.com/BrclioData/brclio-sss-023) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
-| brclio-sss-024 | [brclio-sss-024](https://github.com/BrclioData/brclio-sss-024) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
+| brclio-sss-023 | [brclio-sss-023](https://github.com/BrclioData/brclio-sss-023) | 55 | 4161300605 | 6330 | [5bd3fd660ef45e663872a8df4c91725f00faac83](https://github.com/BrclioData/brclio-sss-023/commit/5bd3fd660ef45e663872a8df4c91725f00faac83) | 媒体及 Git 提交已核验 |
+| brclio-sss-024 | [brclio-sss-024](https://github.com/BrclioData/brclio-sss-024) | 2 | 160713244 | 244 | [ea8fa4d188803d3ac420756c6dec01ca3872301d](https://github.com/BrclioData/brclio-sss-024/commit/ea8fa4d188803d3ac420756c6dec01ca3872301d) | 媒体及 Git 提交已核验 |
 | brclio-sss-025 | [brclio-sss-025](https://github.com/BrclioData/brclio-sss-025) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
 | brclio-sss-026 | [brclio-sss-026](https://github.com/BrclioData/brclio-sss-026) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
 | brclio-sss-027 | [brclio-sss-027](https://github.com/BrclioData/brclio-sss-027) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |

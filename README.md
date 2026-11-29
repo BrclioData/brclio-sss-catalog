@@ -22,7 +22,9 @@
 
 ## 批量导入音频
 
-`/audio.json` 覆盖 1,006 个音频文件。播放器读取 `items[].playback_url`，按 `id` 新增或更新曲目。HLS 曲目提供 M3U8 播放链接，`mime_type` 为 `application/vnd.apple.mpegurl`。已可播放的曲目在 `items` 中，待上线曲目在 `pending` 中，两者合计等于 `total_count`。
+`/audio.json` 覆盖 1,006 个音频文件。首次导入时合并 `items` 和 `pending`，按稳定的 `id` 建立全部曲目。仅对 `items` 中的条目启用播放，使用 `items[].playback_url`。再次导入时按同一 `id` 更新，原先待上线的曲目可直接启用。HLS 曲目的播放入口为 M3U8，`mime_type` 为 `application/vnd.apple.mpegurl`。
+
+两组条目的 `github_file_url` 指向私有仓库中已核验提交的音频文件或 HLS 清单。具有该仓库访问权限的用户可打开链接核对归档。待上线曲目保留在 `pending`，`count` 和 `pending_count` 合计等于 `total_count`。
 
 浏览器和 Node.js 可以直接用 `fetch` 读取 JSON。Python 后端使用 `urllib` 时，请将 HTTP 请求头 `User-Agent` 设为播放器自己的名称和版本，例如 `BrclioPlayer/1.0`。Cloudflare 会对默认的 `Python-urllib` 客户端返回 HTTP 403。
 
