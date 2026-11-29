@@ -1,6 +1,6 @@
 # Super Simple Songs 音视频部署目录
 
-当前目录收录 480 个已验证的播放入口，分布在 3 个媒体仓库中。
+当前目录收录 687 个已验证的播放入口，分布在 4 个媒体仓库中。
 
 中央目录由 Cloudflare Pages 项目 `brclio-sss-catalog-git` 跟踪本仓库的 `main` 分支。推送到 `main` 后，Cloudflare 会自动发布 `public/`。[打开目录首页](https://brclio-sss-catalog-git.pages.dev/) · [读取 JSON 索引](https://brclio-sss-catalog-git.pages.dev/index.json)
 
