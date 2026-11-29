@@ -2,7 +2,7 @@
 
 组织 BrclioData。每个仓库的媒体体积上限为 4.2 GB（十进制），每个仓库根目录的 media.json 提供逐文件对应关系。
 
-[总目录仓库](https://github.com/BrclioData/brclio-sss-catalog) 保存三份 Markdown、CSV 和可搜索的目录首页。
+[总目录仓库](https://github.com/BrclioData/brclio-sss-catalog) 保存 Markdown 清单、CSV、播放器 JSON 和目录首页。
 
 | 仓库 | 私有仓库地址 | 媒体数 | 媒体字节 | 媒体文件及分片数 | 提交 SHA | 状态 |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | brclio-sss-004 | [brclio-sss-004](https://github.com/BrclioData/brclio-sss-004) | 207 | 4195929356 | 962 | [61ad15c49c814538e0034be3168b1848d2848c5c](https://github.com/BrclioData/brclio-sss-004/commit/61ad15c49c814538e0034be3168b1848d2848c5c) | 媒体及 Git 提交已核验 |
 | brclio-sss-005 | [brclio-sss-005](https://github.com/BrclioData/brclio-sss-005) | 28 | 3671094509 | 2658 | [f25065ed49b5b062796622748d9aec0e44432efe](https://github.com/BrclioData/brclio-sss-005/commit/f25065ed49b5b062796622748d9aec0e44432efe) | 媒体及 Git 提交已核验 |
 | brclio-sss-006 | [brclio-sss-006](https://github.com/BrclioData/brclio-sss-006) | 7 | 4152291384 | 2336 | [dc5b3432aa1d28364967b890d529e9b9a507b863](https://github.com/BrclioData/brclio-sss-006/commit/dc5b3432aa1d28364967b890d529e9b9a507b863) | 媒体及 Git 提交已核验 |
-| brclio-sss-007 | [brclio-sss-007](https://github.com/BrclioData/brclio-sss-007) | 10 | 4195499690 | 2085 | [1b50570139e62f9330f5eaac3746760beebf38f0](https://github.com/BrclioData/brclio-sss-007/commit/1b50570139e62f9330f5eaac3746760beebf38f0) | 媒体及 Git 提交已核验 |
+| brclio-sss-007 | [brclio-sss-007](https://github.com/BrclioData/brclio-sss-007) | 10 | 4195499690 | 2085 | [95245997d6c928db7e7547d045802b84365ec722](https://github.com/BrclioData/brclio-sss-007/commit/95245997d6c928db7e7547d045802b84365ec722) | 媒体及 Git 提交已核验 |
 | brclio-sss-008 | [brclio-sss-008](https://github.com/BrclioData/brclio-sss-008) | 9 | 3475159468 | 1740 | [0f3676c22f6454e25a80b66866ac516fea70bd01](https://github.com/BrclioData/brclio-sss-008/commit/0f3676c22f6454e25a80b66866ac516fea70bd01) | 媒体及 Git 提交已核验 |
 | brclio-sss-009 | [brclio-sss-009](https://github.com/BrclioData/brclio-sss-009) | 12 | 3812367710 | 2005 | [c07e839865ab1b9a6aaf5683f5952638a77301d7](https://github.com/BrclioData/brclio-sss-009/commit/c07e839865ab1b9a6aaf5683f5952638a77301d7) | 媒体及 Git 提交已核验 |
 | brclio-sss-010 | [brclio-sss-010](https://github.com/BrclioData/brclio-sss-010) | 12 | 3933898386 | 1866 | [39e17cdcab354bc400f7043994ac80d8a66b509e](https://github.com/BrclioData/brclio-sss-010/commit/39e17cdcab354bc400f7043994ac80d8a66b509e) | 媒体及 Git 提交已核验 |
@@ -23,7 +23,7 @@
 | brclio-sss-015 | [brclio-sss-015](https://github.com/BrclioData/brclio-sss-015) | 163 | 4197094011 | 1092 | [142460fcb0efccbd3b8ec7ad8ab5aed483c0fb7d](https://github.com/BrclioData/brclio-sss-015/commit/142460fcb0efccbd3b8ec7ad8ab5aed483c0fb7d) | 媒体及 Git 提交已核验 |
 | brclio-sss-016 | [brclio-sss-016](https://github.com/BrclioData/brclio-sss-016) | 23 | 4163796839 | 3450 | [36fcbc023a4f77dff610c2ced8ecf0ec0226ef1a](https://github.com/BrclioData/brclio-sss-016/commit/36fcbc023a4f77dff610c2ced8ecf0ec0226ef1a) | 媒体及 Git 提交已核验 |
 | brclio-sss-017 | [brclio-sss-017](https://github.com/BrclioData/brclio-sss-017) | 21 | 4103474575 | 3877 | [c5514e27dde9f0565b215c9bbd925ba8a4cc756c](https://github.com/BrclioData/brclio-sss-017/commit/c5514e27dde9f0565b215c9bbd925ba8a4cc756c) | 媒体及 Git 提交已核验 |
-| brclio-sss-018 | [brclio-sss-018](https://github.com/BrclioData/brclio-sss-018) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
+| brclio-sss-018 | [brclio-sss-018](https://github.com/BrclioData/brclio-sss-018) | 16 | 4033108528 | 3168 | [a154eb67c4e97a9ee47cd686090bba7db8b00e07](https://github.com/BrclioData/brclio-sss-018/commit/a154eb67c4e97a9ee47cd686090bba7db8b00e07) | 媒体及 Git 提交已核验 |
 | brclio-sss-019 | [brclio-sss-019](https://github.com/BrclioData/brclio-sss-019) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
 | brclio-sss-020 | [brclio-sss-020](https://github.com/BrclioData/brclio-sss-020) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
 | brclio-sss-021 | [brclio-sss-021](https://github.com/BrclioData/brclio-sss-021) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
