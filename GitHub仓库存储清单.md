@@ -24,8 +24,8 @@
 | brclio-sss-016 | [brclio-sss-016](https://github.com/BrclioData/brclio-sss-016) | 23 | 4163796839 | 3450 | [36fcbc023a4f77dff610c2ced8ecf0ec0226ef1a](https://github.com/BrclioData/brclio-sss-016/commit/36fcbc023a4f77dff610c2ced8ecf0ec0226ef1a) | 媒体及 Git 提交已核验 |
 | brclio-sss-017 | [brclio-sss-017](https://github.com/BrclioData/brclio-sss-017) | 21 | 4103474575 | 3877 | [c5514e27dde9f0565b215c9bbd925ba8a4cc756c](https://github.com/BrclioData/brclio-sss-017/commit/c5514e27dde9f0565b215c9bbd925ba8a4cc756c) | 媒体及 Git 提交已核验 |
 | brclio-sss-018 | [brclio-sss-018](https://github.com/BrclioData/brclio-sss-018) | 16 | 4033108528 | 3168 | [a154eb67c4e97a9ee47cd686090bba7db8b00e07](https://github.com/BrclioData/brclio-sss-018/commit/a154eb67c4e97a9ee47cd686090bba7db8b00e07) | 媒体及 Git 提交已核验 |
-| brclio-sss-019 | [brclio-sss-019](https://github.com/BrclioData/brclio-sss-019) | 47 | 4184490264 | 6325 | [9cc6b622bce9ec824c3dc4102e6fcf5c8e46b2e8](https://github.com/BrclioData/brclio-sss-019/commit/9cc6b622bce9ec824c3dc4102e6fcf5c8e46b2e8) | 媒体及 Git 提交已核验 |
-| brclio-sss-020 | [brclio-sss-020](https://github.com/BrclioData/brclio-sss-020) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
+| brclio-sss-019 | [brclio-sss-019](https://github.com/BrclioData/brclio-sss-019) | 47 | 4184490264 | 6325 | [a82ba91691a7c0a558dcdacf0a133d108edb5bc3](https://github.com/BrclioData/brclio-sss-019/commit/a82ba91691a7c0a558dcdacf0a133d108edb5bc3) | 媒体及 Git 提交已核验 |
+| brclio-sss-020 | [brclio-sss-020](https://github.com/BrclioData/brclio-sss-020) | 65 | 4174453561 | 6167 | [8de31f8bc624cdd699da6939f0f4158315f06921](https://github.com/BrclioData/brclio-sss-020/commit/8de31f8bc624cdd699da6939f0f4158315f06921) | 媒体及 Git 提交已核验 |
 | brclio-sss-021 | [brclio-sss-021](https://github.com/BrclioData/brclio-sss-021) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
 | brclio-sss-022 | [brclio-sss-022](https://github.com/BrclioData/brclio-sss-022) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
 | brclio-sss-023 | [brclio-sss-023](https://github.com/BrclioData/brclio-sss-023) | 0 | 0 | 0 | — | 已建库，等待媒体提交 |
