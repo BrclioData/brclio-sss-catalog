@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "count": 753,
+  "count": 760,
   "total_count": 1006,
-  "pending_count": 253,
+  "pending_count": 246,
   "items": [
     {
       "id": "a/hZcahsDm240-webm",
@@ -5045,6 +5045,20 @@
       "mime_type": "application/vnd.apple.mpegurl"
     },
     {
+      "id": "a/ncDdyeeHty0-webm",
+      "title": "Caitie's Classroom Live - Animals!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-011",
+      "repo": "brclio-sss-011",
+      "playback_url": "https://brclio-sss-011-2nl.pages.dev/a/ncDdyeeHty0-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-011-2nl.pages.dev/a/ncDdyeeHty0-webm/index.m3u8",
+      "gateway_path": "/s011/a/ncDdyeeHty0-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
       "id": "a/ksAc4VHkhPY-m4a",
       "title": "Caitie's Classroom Live - Back To School!",
       "category": "直播与回放",
@@ -5101,6 +5115,34 @@
       "mime_type": "application/vnd.apple.mpegurl"
     },
     {
+      "id": "a/1WBRtOUePBk-m4a",
+      "title": "Caitie's Classroom Live - Colors!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-011",
+      "repo": "brclio-sss-011",
+      "playback_url": "https://brclio-sss-011-2nl.pages.dev/a/1WBRtOUePBk-m4a/index.m3u8",
+      "pages_url": "https://brclio-sss-011-2nl.pages.dev/a/1WBRtOUePBk-m4a/index.m3u8",
+      "gateway_path": "/s011/a/1WBRtOUePBk-m4a/index.m3u8",
+      "source_format": "m4a",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/7HeCk3QZGj8-webm",
+      "title": "Caitie's Classroom Live - Colors!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "webm",
+      "project": "brclio-sss-011",
+      "repo": "brclio-sss-011",
+      "playback_url": "https://brclio-sss-011-2nl.pages.dev/a/7HeCk3QZGj8-webm/file.webm",
+      "pages_url": "https://brclio-sss-011-2nl.pages.dev/a/7HeCk3QZGj8-webm/file.webm",
+      "gateway_path": "/s011/a/7HeCk3QZGj8-webm/file.webm",
+      "source_format": "webm",
+      "mime_type": "audio/webm"
+    },
+    {
       "id": "a/MbKxYtmLmY4-webm",
       "title": "Caitie's Classroom Live - Construction!",
       "category": "直播与回放",
@@ -5111,6 +5153,20 @@
       "playback_url": "https://brclio-sss-009-7yn.pages.dev/a/MbKxYtmLmY4-webm/index.m3u8",
       "pages_url": "https://brclio-sss-009-7yn.pages.dev/a/MbKxYtmLmY4-webm/index.m3u8",
       "gateway_path": "/s009/a/MbKxYtmLmY4-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/IChDopWER90-webm",
+      "title": "Caitie's Classroom Live - Creepy Crawly BUGS!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-011",
+      "repo": "brclio-sss-011",
+      "playback_url": "https://brclio-sss-011-2nl.pages.dev/a/IChDopWER90-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-011-2nl.pages.dev/a/IChDopWER90-webm/index.m3u8",
+      "gateway_path": "/s011/a/IChDopWER90-webm/index.m3u8",
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl"
     },
@@ -5143,6 +5199,20 @@
       "mime_type": "application/vnd.apple.mpegurl"
     },
     {
+      "id": "a/swaPHzTKwUU-m4a",
+      "title": "Caitie's Classroom Live - Listen! Listen! What's that sound!?",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-011",
+      "repo": "brclio-sss-011",
+      "playback_url": "https://brclio-sss-011-2nl.pages.dev/a/swaPHzTKwUU-m4a/index.m3u8",
+      "pages_url": "https://brclio-sss-011-2nl.pages.dev/a/swaPHzTKwUU-m4a/index.m3u8",
+      "gateway_path": "/s011/a/swaPHzTKwUU-m4a/index.m3u8",
+      "source_format": "m4a",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
       "id": "a/8ER33r-s_mE-webm",
       "title": "Caitie's Classroom Live - PETS!",
       "category": "直播与回放",
@@ -5154,6 +5224,34 @@
       "pages_url": "https://brclio-sss-006-82e.pages.dev/a/8ER33r-s_mE-webm/index.m3u8",
       "gateway_path": "/s006/a/8ER33r-s_mE-webm/index.m3u8",
       "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/7Ob8UGoVpzo-webm",
+      "title": "Caitie's Classroom Live - Pizza!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-011",
+      "repo": "brclio-sss-011",
+      "playback_url": "https://brclio-sss-011-2nl.pages.dev/a/7Ob8UGoVpzo-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-011-2nl.pages.dev/a/7Ob8UGoVpzo-webm/index.m3u8",
+      "gateway_path": "/s011/a/7Ob8UGoVpzo-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl"
+    },
+    {
+      "id": "a/8Mwnel9Thls-m4a",
+      "title": "Caitie's Classroom Live - Spring!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-011",
+      "repo": "brclio-sss-011",
+      "playback_url": "https://brclio-sss-011-2nl.pages.dev/a/8Mwnel9Thls-m4a/index.m3u8",
+      "pages_url": "https://brclio-sss-011-2nl.pages.dev/a/8Mwnel9Thls-m4a/index.m3u8",
+      "gateway_path": "/s011/a/8Mwnel9Thls-m4a/index.m3u8",
+      "source_format": "m4a",
       "mime_type": "application/vnd.apple.mpegurl"
     },
     {
@@ -10561,12 +10659,6 @@
       "source_format": "webm"
     },
     {
-      "id": "a/ncDdyeeHty0-webm",
-      "title": "Caitie's Classroom Live - Animals!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
       "id": "a/dRZNHSOmVZk-webm",
       "title": "Caitie's Classroom Live - Baby Shark!",
       "category": "直播与回放",
@@ -10579,26 +10671,8 @@
       "source_format": "m4a"
     },
     {
-      "id": "a/1WBRtOUePBk-m4a",
-      "title": "Caitie's Classroom Live - Colors!",
-      "category": "直播与回放",
-      "source_format": "m4a"
-    },
-    {
-      "id": "a/7HeCk3QZGj8-webm",
-      "title": "Caitie's Classroom Live - Colors!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
       "id": "a/Ku4dUVQV4Nw-webm",
       "title": "Caitie's Classroom Live - Counting With Caitie!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/IChDopWER90-webm",
-      "title": "Caitie's Classroom Live - Creepy Crawly BUGS!",
       "category": "直播与回放",
       "source_format": "webm"
     },
@@ -10611,24 +10685,6 @@
     {
       "id": "a/pbW-ijqedlo-m4a",
       "title": "Caitie's Classroom Live - Getting Ready!",
-      "category": "直播与回放",
-      "source_format": "m4a"
-    },
-    {
-      "id": "a/swaPHzTKwUU-m4a",
-      "title": "Caitie's Classroom Live - Listen! Listen! What's that sound!?",
-      "category": "直播与回放",
-      "source_format": "m4a"
-    },
-    {
-      "id": "a/7Ob8UGoVpzo-webm",
-      "title": "Caitie's Classroom Live - Pizza!",
-      "category": "直播与回放",
-      "source_format": "webm"
-    },
-    {
-      "id": "a/8Mwnel9Thls-m4a",
-      "title": "Caitie's Classroom Live - Spring!",
       "category": "直播与回放",
       "source_format": "m4a"
     },
