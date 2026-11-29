@@ -21,4 +21,5 @@
 | brclio-sss-013 | https://brclio-sss-013.pages.dev | brclio-sss-013 | 20bde806-0aea-454e-80b7-6e046097422b | 已验证 |
 | brclio-sss-014 | https://brclio-sss-014.pages.dev | brclio-sss-014 | 84306479-6dfb-4816-a6e6-2aeffaded2ed | 已验证 |
 | brclio-sss-015 | https://brclio-sss-015.pages.dev | brclio-sss-015 | c2c52f6e-201c-43d9-b7d1-a7c0e4c88fcb | 已验证 |
-| brclio-sss-016 | 待确认 | brclio-sss-016 | — | 准备中 |
+| brclio-sss-016 | https://brclio-sss-016.pages.dev | brclio-sss-016 | 59e27db6-0be2-4820-ba59-f2fcb62f356c | 已验证 |
+| brclio-sss-017 | 待确认 | brclio-sss-017 | — | 准备中 |
