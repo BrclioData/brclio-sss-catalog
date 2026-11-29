@@ -20,5 +20,5 @@
 | brclio-sss-012 | https://github.com/BrclioData/brclio-sss-012 | 14 | 4120894779 | 2062 | 905ec7d5c45634c0764946fbebac01b3ea38a3e6 | 已验证 |
 | brclio-sss-013 | https://github.com/BrclioData/brclio-sss-013 | 63 | 4175388029 | 1251 | e274b37dc6b2b86e387dbe5c00eca79d23abe198 | 已验证 |
 | brclio-sss-014 | https://github.com/BrclioData/brclio-sss-014 | 350 | 4189491934 | 985 | 3a3952240bfc2cfcc52831dbe96f2153216e22a6 | 已验证 |
-| brclio-sss-015 | 待确认 | 163 | 4197094011 | 1092 | — | 待上传 |
-| brclio-sss-016 | 待确认 | 6 | 376458768 | 245 | — | 准备中 |
+| brclio-sss-015 | https://github.com/BrclioData/brclio-sss-015 | 163 | 4197094011 | 1092 | 142460fcb0efccbd3b8ec7ad8ab5aed483c0fb7d | 已验证 |
+| brclio-sss-016 | 待确认 | 16 | 2401229069 | 1778 | — | 准备中 |
