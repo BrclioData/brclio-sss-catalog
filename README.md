@@ -2,7 +2,7 @@
 
 当前目录收录 10 个已验证的播放入口，分布在 1 个媒体仓库中。
 
-中央目录由 Cloudflare Pages 项目 `brclio-sss-catalog-git` 跟踪本仓库的 `main` 分支。推送到 `main` 后，Cloudflare 会自动发布 `public/`。
+中央目录由 Cloudflare Pages 项目 `brclio-sss-catalog-git` 跟踪本仓库的 `main` 分支。推送到 `main` 后，Cloudflare 会自动发布 `public/`。[打开目录首页](https://brclio-sss-catalog-git.pages.dev/) · [读取 JSON 索引](https://brclio-sss-catalog-git.pages.dev/index.json)
 
 | 文件 | 内容 |
 | --- | --- |

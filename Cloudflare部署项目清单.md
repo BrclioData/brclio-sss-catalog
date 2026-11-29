@@ -2,6 +2,8 @@
 
 部署账号为 Cleland2018@gmail.com。每个媒体项目对应一个私有仓库。[打开该账号的 Workers 与 Pages 控制台](https://dash.cloudflare.com/f8f21d45f3ac2dbc394c0b50fd776799/workers-and-pages)。
 
+[总目录项目](https://brclio-sss-catalog-git.pages.dev/) 提供跨仓库搜索，以及自定义域名可沿用的播放路径。
+
 | 项目 | 生产域名 | 对应仓库 | 部署 ID | 状态 |
 |---|---|---|---|---|
 | brclio-sss-001-git | https://brclio-sss-001-git.pages.dev | brclio-sss-001 | f338127b-4899-41dc-9dd7-7a648593dc51 | 已验证 |
