@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "count": 980,
+  "count": 991,
   "total_count": 1006,
-  "pending_count": 26,
+  "pending_count": 15,
   "items": [
     {
       "id": "a/hZcahsDm240-webm",
@@ -10535,6 +10535,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-022/blob/20ef7bdd6473219265a9c1dfb14ea2555a1263f2/public/a/CNVCL0LH8KQ-webm/index.m3u8"
     },
     {
+      "id": "a/oWkOkpzyD3Y-webm",
+      "title": "After A While, Crocodile + More | Goodbye Song | Super Simple Songs for Kids",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/oWkOkpzyD3Y-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/oWkOkpzyD3Y-webm/index.m3u8",
+      "gateway_path": "/s017/a/oWkOkpzyD3Y-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/oWkOkpzyD3Y-webm/index.m3u8"
+    },
+    {
       "id": "a/A8hjmsBKM5w-webm",
       "title": "Alice The Camel + More | Kids Songs | Super Simple Songs",
       "category": "长篇合集",
@@ -10578,6 +10593,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-022/blob/20ef7bdd6473219265a9c1dfb14ea2555a1263f2/public/a/YaV4Zq0kLQU-webm/index.m3u8"
+    },
+    {
+      "id": "a/Woc5c8mePR4-webm",
+      "title": "Animal Sounds Songs + More | Nursery Rhymes for Preschool | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/Woc5c8mePR4-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/Woc5c8mePR4-webm/index.m3u8",
+      "gateway_path": "/s017/a/Woc5c8mePR4-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/Woc5c8mePR4-webm/index.m3u8"
     },
     {
       "id": "a/IVkMX9bZtgM-webm",
@@ -10833,6 +10863,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-021/blob/427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa/public/a/XorFEWPieMk-webm/index.m3u8"
+    },
+    {
+      "id": "a/QZC5x0_EXYM-webm",
+      "title": "BINGO + More | Top Kids Songs and Nursery Rhymes | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/QZC5x0_EXYM-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/QZC5x0_EXYM-webm/index.m3u8",
+      "gateway_path": "/s017/a/QZC5x0_EXYM-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/QZC5x0_EXYM-webm/index.m3u8"
     },
     {
       "id": "a/eMhGm5LrBDs-webm",
@@ -11930,6 +11975,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-021/blob/427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa/public/a/GHj-C7TfgkE-webm/index.m3u8"
     },
     {
+      "id": "a/E-A8iFEFMUE-webm",
+      "title": "I See Something Blue + More | Colors Song for Kids! | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/E-A8iFEFMUE-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/E-A8iFEFMUE-webm/index.m3u8",
+      "gateway_path": "/s017/a/E-A8iFEFMUE-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/E-A8iFEFMUE-webm/index.m3u8"
+    },
+    {
       "id": "a/rJC-DcTrcxE-webm",
       "title": "I Spy + More | Best of Halloween | Super Simple Songs",
       "category": "长篇合集",
@@ -12440,6 +12500,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-022/blob/20ef7bdd6473219265a9c1dfb14ea2555a1263f2/public/a/Tv-eOs4FsaU-webm/index.m3u8"
     },
     {
+      "id": "a/OHWoM2hoRbc-webm",
+      "title": "Mary Had A Little Lamb + More | Kids Songs | Super Simple Nursery Rhymes",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/OHWoM2hoRbc-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/OHWoM2hoRbc-webm/index.m3u8",
+      "gateway_path": "/s017/a/OHWoM2hoRbc-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/OHWoM2hoRbc-webm/index.m3u8"
+    },
+    {
       "id": "a/EAx6VZteAwQ-webm",
       "title": "Me! (featuring Noodle & Pals) | + More Kids Songs | Super Simple Songs",
       "category": "长篇合集",
@@ -12680,6 +12755,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-021/blob/427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa/public/a/W8iWiPeQssw-webm/index.m3u8"
     },
     {
+      "id": "a/0pAZq7VHA2I-webm",
+      "title": "One Little Finger + More | Nursery Rhymes | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/0pAZq7VHA2I-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/0pAZq7VHA2I-webm/index.m3u8",
+      "gateway_path": "/s017/a/0pAZq7VHA2I-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/0pAZq7VHA2I-webm/index.m3u8"
+    },
+    {
       "id": "a/t_jBYEPvqS4-webm",
       "title": "One Little Finger from Sing Along With Tobee | + More Kids Songs | Super Simple Songs",
       "category": "长篇合集",
@@ -12693,6 +12783,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-020/blob/bbfded561159930fae762430b9ea084599a19fff/public/a/t_jBYEPvqS4-webm/index.m3u8"
+    },
+    {
+      "id": "a/Gz_njDXFCSU-webm",
+      "title": "One Potato, Two Potatoes + More | Kids Songs and Nursery Rhymes | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/Gz_njDXFCSU-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/Gz_njDXFCSU-webm/index.m3u8",
+      "gateway_path": "/s017/a/Gz_njDXFCSU-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/Gz_njDXFCSU-webm/index.m3u8"
     },
     {
       "id": "a/hGakU7jeWGA-webm",
@@ -13053,6 +13158,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-023/blob/5bd3fd660ef45e663872a8df4c91725f00faac83/public/a/vyyllg6fx1I-webm/index.m3u8"
+    },
+    {
+      "id": "a/F-BVN97JlXc-webm",
+      "title": "Row Row Row Your Boat + More | Favorite Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/F-BVN97JlXc-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/F-BVN97JlXc-webm/index.m3u8",
+      "gateway_path": "/s017/a/F-BVN97JlXc-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/F-BVN97JlXc-webm/index.m3u8"
     },
     {
       "id": "a/G5AziK_oF8A-webm",
@@ -13428,6 +13548,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-020/blob/bbfded561159930fae762430b9ea084599a19fff/public/a/o6BsA84i-fQ-webm/index.m3u8"
+    },
+    {
+      "id": "a/BTQpTzEdfIM-webm",
+      "title": "Ten In The Bed + More | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/BTQpTzEdfIM-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/BTQpTzEdfIM-webm/index.m3u8",
+      "gateway_path": "/s017/a/BTQpTzEdfIM-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/BTQpTzEdfIM-webm/index.m3u8"
     },
     {
       "id": "a/n8PyUO2PL4A-webm",
@@ -13955,6 +14090,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-021/blob/427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa/public/a/gHdJy5aAgUA-webm/index.m3u8"
     },
     {
+      "id": "a/7D4K9oi7oBM-webm",
+      "title": "Top 10 Counting Songs | Learn To Count | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "webm",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/7D4K9oi7oBM-webm/file.webm",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/7D4K9oi7oBM-webm/file.webm",
+      "gateway_path": "/s017/a/7D4K9oi7oBM-webm/file.webm",
+      "source_format": "webm",
+      "mime_type": "audio/webm",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/7D4K9oi7oBM-webm/file.webm"
+    },
+    {
       "id": "a/N8gOM-A3cUw-webm",
       "title": "Top 20 Active Songs! | Super Simple’s 20th Anniversary! | Let's Move!",
       "category": "长篇合集",
@@ -14328,6 +14478,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-021/blob/427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa/public/a/z5muVY5jwd0-webm/index.m3u8"
+    },
+    {
+      "id": "a/6in9pefUExE-webm",
+      "title": "Walking In The Jungle + More | Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-017",
+      "repo": "brclio-sss-017",
+      "playback_url": "https://brclio-sss-017.pages.dev/a/6in9pefUExE-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-017.pages.dev/a/6in9pefUExE-webm/index.m3u8",
+      "gateway_path": "/s017/a/6in9pefUExE-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/6in9pefUExE-webm/index.m3u8"
     },
     {
       "id": "a/HRWduGnuH-4-webm",
@@ -14756,27 +14921,6 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/Qy3Pl2K-igg-m4a/file.m4a"
     },
     {
-      "id": "a/oWkOkpzyD3Y-webm",
-      "title": "After A While, Crocodile + More | Goodbye Song | Super Simple Songs for Kids",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/oWkOkpzyD3Y-webm/index.m3u8"
-    },
-    {
-      "id": "a/Woc5c8mePR4-webm",
-      "title": "Animal Sounds Songs + More | Nursery Rhymes for Preschool | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/Woc5c8mePR4-webm/index.m3u8"
-    },
-    {
-      "id": "a/QZC5x0_EXYM-webm",
-      "title": "BINGO + More | Top Kids Songs and Nursery Rhymes | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/QZC5x0_EXYM-webm/index.m3u8"
-    },
-    {
       "id": "a/VTmmoaO2M_U-webm",
       "title": "Five Little Monkeys | + More Super Simple Songs & Nursery Rhymes",
       "category": "长篇合集",
@@ -14791,25 +14935,11 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/J1X3t5ErqfM-webm/index.m3u8"
     },
     {
-      "id": "a/E-A8iFEFMUE-webm",
-      "title": "I See Something Blue + More | Colors Song for Kids! | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/E-A8iFEFMUE-webm/index.m3u8"
-    },
-    {
       "id": "a/eL_fl1Ebt7c-webm",
       "title": "Let's Go To The Zoo | + More Super Simple Songs",
       "category": "长篇合集",
       "source_format": "webm",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/eL_fl1Ebt7c-webm/index.m3u8"
-    },
-    {
-      "id": "a/OHWoM2hoRbc-webm",
-      "title": "Mary Had A Little Lamb + More | Kids Songs | Super Simple Nursery Rhymes",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/OHWoM2hoRbc-webm/index.m3u8"
     },
     {
       "id": "a/agFzFL_HL3Y-webm",
@@ -14819,20 +14949,6 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/agFzFL_HL3Y-webm/index.m3u8"
     },
     {
-      "id": "a/0pAZq7VHA2I-webm",
-      "title": "One Little Finger + More | Nursery Rhymes | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/0pAZq7VHA2I-webm/index.m3u8"
-    },
-    {
-      "id": "a/Gz_njDXFCSU-webm",
-      "title": "One Potato, Two Potatoes + More | Kids Songs and Nursery Rhymes | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/Gz_njDXFCSU-webm/index.m3u8"
-    },
-    {
       "id": "a/5oJCPcjeku8-webm",
       "title": "Open Shut Them + More | Kids Opposites Song | Super Simple Songs",
       "category": "长篇合集",
@@ -14840,39 +14956,11 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/5oJCPcjeku8-webm/index.m3u8"
     },
     {
-      "id": "a/F-BVN97JlXc-webm",
-      "title": "Row Row Row Your Boat + More | Favorite Kids Songs | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/F-BVN97JlXc-webm/index.m3u8"
-    },
-    {
-      "id": "a/BTQpTzEdfIM-webm",
-      "title": "Ten In The Bed + More | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/BTQpTzEdfIM-webm/index.m3u8"
-    },
-    {
       "id": "a/CG8F-6dZk8k-webm",
       "title": "The Bath Song + More | Songs for Kids! | Super Simple Songs",
       "category": "长篇合集",
       "source_format": "webm",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/CG8F-6dZk8k-webm/index.m3u8"
-    },
-    {
-      "id": "a/7D4K9oi7oBM-webm",
-      "title": "Top 10 Counting Songs | Learn To Count | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/7D4K9oi7oBM-webm/file.webm"
-    },
-    {
-      "id": "a/6in9pefUExE-webm",
-      "title": "Walking In The Jungle + More | Kids Songs | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/6in9pefUExE-webm/index.m3u8"
     },
     {
       "id": "a/1dUJVrEopYE-webm",
