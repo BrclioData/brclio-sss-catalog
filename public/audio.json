@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "count": 935,
+  "count": 937,
   "total_count": 1006,
-  "pending_count": 71,
+  "pending_count": 69,
   "items": [
     {
       "id": "a/hZcahsDm240-webm",
@@ -11465,6 +11465,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-022/blob/20ef7bdd6473219265a9c1dfb14ea2555a1263f2/public/a/R8o-1mbEPFQ-webm/index.m3u8"
     },
     {
+      "id": "a/eG79CW3Fh4Y-webm",
+      "title": "If You’re Happy And You Know It | + More Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-024",
+      "repo": "brclio-sss-024",
+      "playback_url": "https://brclio-sss-024.pages.dev/a/eG79CW3Fh4Y-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-024.pages.dev/a/eG79CW3Fh4Y-webm/index.m3u8",
+      "gateway_path": "/s024/a/eG79CW3Fh4Y-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-024/blob/ea8fa4d188803d3ac420756c6dec01ca3872301d/public/a/eG79CW3Fh4Y-webm/index.m3u8"
+    },
+    {
       "id": "a/i14agob4uYU-webm",
       "title": "If You’re Happy And You Know It | + More Kids Songs | Super Simple Songs",
       "category": "长篇合集",
@@ -12543,6 +12558,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-021/blob/427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa/public/a/5zXtxtrGKEw-webm/index.m3u8"
+    },
+    {
+      "id": "a/6O8eH-J6DHY-webm",
+      "title": "Skidamarink (Sing Along With Tobee) | + More Kids Songs from Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-024",
+      "repo": "brclio-sss-024",
+      "playback_url": "https://brclio-sss-024.pages.dev/a/6O8eH-J6DHY-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-024.pages.dev/a/6O8eH-J6DHY-webm/index.m3u8",
+      "gateway_path": "/s024/a/6O8eH-J6DHY-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-024/blob/ea8fa4d188803d3ac420756c6dec01ca3872301d/public/a/6O8eH-J6DHY-webm/index.m3u8"
     },
     {
       "id": "a/_6crTXWqNwg-webm",
@@ -14382,13 +14412,6 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-016/blob/36fcbc023a4f77dff610c2ced8ecf0ec0226ef1a/public/a/fYP-3q22too-webm/index.m3u8"
     },
     {
-      "id": "a/eG79CW3Fh4Y-webm",
-      "title": "If You’re Happy And You Know It | + More Kids Songs | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-024/blob/ea8fa4d188803d3ac420756c6dec01ca3872301d/public/a/eG79CW3Fh4Y-webm/index.m3u8"
-    },
-    {
       "id": "a/-92GYYTkKbM-webm",
       "title": "Jingle Bells + More | Classic Christmas Songs for Kids | Super Simple Songs",
       "category": "长篇合集",
@@ -14464,13 +14487,6 @@
       "category": "长篇合集",
       "source_format": "webm",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-016/blob/36fcbc023a4f77dff610c2ced8ecf0ec0226ef1a/public/a/jtQiwl7ZLG8-webm/file.webm"
-    },
-    {
-      "id": "a/6O8eH-J6DHY-webm",
-      "title": "Skidamarink (Sing Along With Tobee) | + More Kids Songs from Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-024/blob/ea8fa4d188803d3ac420756c6dec01ca3872301d/public/a/6O8eH-J6DHY-webm/index.m3u8"
     },
     {
       "id": "a/BTQpTzEdfIM-webm",
