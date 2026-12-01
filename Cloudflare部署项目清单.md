@@ -4,8 +4,6 @@
 
 [总目录项目](https://brclio-sss-catalog-git.pages.dev/) 提供跨仓库搜索，以及自定义域名可沿用的播放路径。
 
-Cloudflare 返回 `HTTP 400 8000027`，账号的 Pages 项目数量已达上限。现有项目继续部署和核验。新项目将于北京时间 2026-12-01 10:40 尝试创建一次。
-
 | 项目 | 生产网址 | GitHub 来源与分支 | 生产部署的 Git SHA | 部署 ID | 状态 |
 |---|---|---|---|---|---|
 | brclio-sss-catalog-git（总目录） | [https://brclio-sss-catalog-git.pages.dev](https://brclio-sss-catalog-git.pages.dev/) | [BrclioData/brclio-sss-catalog · main](https://github.com/BrclioData/brclio-sss-catalog/tree/main) | [查看 main 提交](https://github.com/BrclioData/brclio-sss-catalog/commits/main/) | [查看生产部署](https://dash.cloudflare.com/f8f21d45f3ac2dbc394c0b50fd776799/pages/view/brclio-sss-catalog-git) | 总目录版本由生产部署记录提供 |
@@ -29,8 +27,41 @@ Cloudflare 返回 `HTTP 400 8000027`，账号的 Pages 项目数量已达上限�
 | brclio-sss-018 | — | [BrclioData/brclio-sss-018 · main](https://github.com/BrclioData/brclio-sss-018/tree/main) | — | — | GitHub 已核验，待部署 |
 | brclio-sss-019 | [https://brclio-sss-019.pages.dev](https://brclio-sss-019.pages.dev/) | [BrclioData/brclio-sss-019 · main](https://github.com/BrclioData/brclio-sss-019/tree/main) | [a82ba91691a7c0a558dcdacf0a133d108edb5bc3](https://github.com/BrclioData/brclio-sss-019/commit/a82ba91691a7c0a558dcdacf0a133d108edb5bc3) | 10e7e767-47be-432a-b54b-91cd561c122c | 已验证 |
 | brclio-sss-020 | [https://brclio-sss-020.pages.dev](https://brclio-sss-020.pages.dev/) | [BrclioData/brclio-sss-020 · main](https://github.com/BrclioData/brclio-sss-020/tree/main) | [8de31f8bc624cdd699da6939f0f4158315f06921](https://github.com/BrclioData/brclio-sss-020/commit/8de31f8bc624cdd699da6939f0f4158315f06921) | b7114f82-8192-4996-a5da-c4b057404ae8 | 已验证 |
-| brclio-sss-021 | — | [BrclioData/brclio-sss-021 · main](https://github.com/BrclioData/brclio-sss-021/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-021 | [https://brclio-sss-021.pages.dev](https://brclio-sss-021.pages.dev/) | [BrclioData/brclio-sss-021 · main](https://github.com/BrclioData/brclio-sss-021/tree/main) | [140ae543e33cbeba39d15d6d9235421f62a221bf](https://github.com/BrclioData/brclio-sss-021/commit/140ae543e33cbeba39d15d6d9235421f62a221bf) | 9e95fb66-810d-44fe-b6a2-91a72938c5d5 | 已验证 |
 | brclio-sss-022 | — | [BrclioData/brclio-sss-022 · main](https://github.com/BrclioData/brclio-sss-022/tree/main) | — | — | GitHub 已核验，待部署 |
-| brclio-sss-023 | — | [BrclioData/brclio-sss-023 · main](https://github.com/BrclioData/brclio-sss-023/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-023 | [https://brclio-sss-023.pages.dev](https://brclio-sss-023.pages.dev/) | [BrclioData/brclio-sss-023 · main](https://github.com/BrclioData/brclio-sss-023/tree/main) | [4dd44d459b7aa86c6378f59caa94e570561a995c](https://github.com/BrclioData/brclio-sss-023/commit/4dd44d459b7aa86c6378f59caa94e570561a995c) | dfa7dbd1-4268-4f0d-b938-6c62400ca7ee | 已部署，核验中 |
 | brclio-sss-024 | — | [BrclioData/brclio-sss-024 · main](https://github.com/BrclioData/brclio-sss-024/tree/main) | — | — | GitHub 已核验，待部署 |
-| brclio-sss-025 | — | [BrclioData/brclio-sss-025 · main](https://github.com/BrclioData/brclio-sss-025/tree/main) | — | — | 准备中 |
+| brclio-sss-025 | — | [BrclioData/brclio-sss-025 · main](https://github.com/BrclioData/brclio-sss-025/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-026 | — | [BrclioData/brclio-sss-026 · main](https://github.com/BrclioData/brclio-sss-026/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-027 | — | [BrclioData/brclio-sss-027 · main](https://github.com/BrclioData/brclio-sss-027/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-028 | — | [BrclioData/brclio-sss-028 · main](https://github.com/BrclioData/brclio-sss-028/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-029 | — | [BrclioData/brclio-sss-029 · main](https://github.com/BrclioData/brclio-sss-029/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-030 | — | [BrclioData/brclio-sss-030 · main](https://github.com/BrclioData/brclio-sss-030/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-031 | — | [BrclioData/brclio-sss-031 · main](https://github.com/BrclioData/brclio-sss-031/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-032 | — | [BrclioData/brclio-sss-032 · main](https://github.com/BrclioData/brclio-sss-032/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-033 | — | [BrclioData/brclio-sss-033 · main](https://github.com/BrclioData/brclio-sss-033/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-034 | — | [BrclioData/brclio-sss-034 · main](https://github.com/BrclioData/brclio-sss-034/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-035 | — | [BrclioData/brclio-sss-035 · main](https://github.com/BrclioData/brclio-sss-035/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-036 | — | [BrclioData/brclio-sss-036 · main](https://github.com/BrclioData/brclio-sss-036/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-037 | — | [BrclioData/brclio-sss-037 · main](https://github.com/BrclioData/brclio-sss-037/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-038 | — | [BrclioData/brclio-sss-038 · main](https://github.com/BrclioData/brclio-sss-038/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-039 | — | [BrclioData/brclio-sss-039 · main](https://github.com/BrclioData/brclio-sss-039/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-040 | — | [BrclioData/brclio-sss-040 · main](https://github.com/BrclioData/brclio-sss-040/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-041 | — | [BrclioData/brclio-sss-041 · main](https://github.com/BrclioData/brclio-sss-041/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-042 | — | [BrclioData/brclio-sss-042 · main](https://github.com/BrclioData/brclio-sss-042/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-043 | — | [BrclioData/brclio-sss-043 · main](https://github.com/BrclioData/brclio-sss-043/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-044 | — | [BrclioData/brclio-sss-044 · main](https://github.com/BrclioData/brclio-sss-044/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-045 | — | [BrclioData/brclio-sss-045 · main](https://github.com/BrclioData/brclio-sss-045/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-046 | — | [BrclioData/brclio-sss-046 · main](https://github.com/BrclioData/brclio-sss-046/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-047 | — | [BrclioData/brclio-sss-047 · main](https://github.com/BrclioData/brclio-sss-047/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-048 | — | [BrclioData/brclio-sss-048 · main](https://github.com/BrclioData/brclio-sss-048/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-049 | — | [BrclioData/brclio-sss-049 · main](https://github.com/BrclioData/brclio-sss-049/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-050 | — | [BrclioData/brclio-sss-050 · main](https://github.com/BrclioData/brclio-sss-050/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-051 | — | [BrclioData/brclio-sss-051 · main](https://github.com/BrclioData/brclio-sss-051/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-052 | — | [BrclioData/brclio-sss-052 · main](https://github.com/BrclioData/brclio-sss-052/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-053 | — | [BrclioData/brclio-sss-053 · main](https://github.com/BrclioData/brclio-sss-053/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-054 | — | [BrclioData/brclio-sss-054 · main](https://github.com/BrclioData/brclio-sss-054/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-055 | — | [BrclioData/brclio-sss-055 · main](https://github.com/BrclioData/brclio-sss-055/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-056 | — | [BrclioData/brclio-sss-056 · main](https://github.com/BrclioData/brclio-sss-056/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-057 | — | [BrclioData/brclio-sss-057 · main](https://github.com/BrclioData/brclio-sss-057/tree/main) | — | — | GitHub 已核验，待部署 |
+| brclio-sss-058 | — | [BrclioData/brclio-sss-058 · main](https://github.com/BrclioData/brclio-sss-058/tree/main) | — | — | GitHub 已核验，待部署 |
