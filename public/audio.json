@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "count": 991,
+  "count": 999,
   "total_count": 1006,
-  "pending_count": 15,
+  "pending_count": 7,
   "items": [
     {
       "id": "a/hZcahsDm240-webm",
@@ -11420,6 +11420,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-021/blob/427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa/public/a/rHtq5GIIUV8-webm/index.m3u8"
     },
     {
+      "id": "a/VTmmoaO2M_U-webm",
+      "title": "Five Little Monkeys | + More Super Simple Songs & Nursery Rhymes",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-018",
+      "repo": "brclio-sss-018",
+      "playback_url": "https://brclio-sss-018.pages.dev/a/VTmmoaO2M_U-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-018.pages.dev/a/VTmmoaO2M_U-webm/index.m3u8",
+      "gateway_path": "/s018/a/VTmmoaO2M_U-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/VTmmoaO2M_U-webm/index.m3u8"
+    },
+    {
       "id": "a/xqHpvx4UYQA-webm",
       "title": "Five Little Monsters Jumping On The Bed | + More Kids Songs | Super Simple Songs",
       "category": "长篇合集",
@@ -11808,6 +11823,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-019/blob/9cc6b622bce9ec824c3dc4102e6fcf5c8e46b2e8/public/a/EE2ty34c7tI-webm/index.m3u8"
+    },
+    {
+      "id": "a/J1X3t5ErqfM-webm",
+      "title": "How's The Weather? + More | Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-018",
+      "repo": "brclio-sss-018",
+      "playback_url": "https://brclio-sss-018.pages.dev/a/J1X3t5ErqfM-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-018.pages.dev/a/J1X3t5ErqfM-webm/index.m3u8",
+      "gateway_path": "/s018/a/J1X3t5ErqfM-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/J1X3t5ErqfM-webm/index.m3u8"
     },
     {
       "id": "a/lca7DvrlrQo-webm",
@@ -12350,6 +12380,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-022/blob/20ef7bdd6473219265a9c1dfb14ea2555a1263f2/public/a/JBhNqFHv5U8-webm/index.m3u8"
     },
     {
+      "id": "a/eL_fl1Ebt7c-webm",
+      "title": "Let's Go To The Zoo | + More Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-018",
+      "repo": "brclio-sss-018",
+      "playback_url": "https://brclio-sss-018.pages.dev/a/eL_fl1Ebt7c-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-018.pages.dev/a/eL_fl1Ebt7c-webm/index.m3u8",
+      "gateway_path": "/s018/a/eL_fl1Ebt7c-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/eL_fl1Ebt7c-webm/index.m3u8"
+    },
+    {
       "id": "a/9w0wJrwNyxg-webm",
       "title": "Let's Take A Picture + More | Kids Songs & Nursery Rhymes | Super Simple Songs",
       "category": "长篇合集",
@@ -12650,6 +12695,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-021/blob/427034dc9408fb67c5fcdb0eac1ade6b5c4e73aa/public/a/RE29EUeJAb0-webm/index.m3u8"
     },
     {
+      "id": "a/agFzFL_HL3Y-webm",
+      "title": "My Teddy Bear + More | Kids Songs & Nursery Rhymes | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-018",
+      "repo": "brclio-sss-018",
+      "playback_url": "https://brclio-sss-018.pages.dev/a/agFzFL_HL3Y-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-018.pages.dev/a/agFzFL_HL3Y-webm/index.m3u8",
+      "gateway_path": "/s018/a/agFzFL_HL3Y-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/agFzFL_HL3Y-webm/index.m3u8"
+    },
+    {
       "id": "a/BFf0kyHoCg4-webm",
       "title": "My Teddy Bear | + More Kids Songs | Super Simple Songs",
       "category": "长篇合集",
@@ -12798,6 +12858,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-017/blob/c5514e27dde9f0565b215c9bbd925ba8a4cc756c/public/a/Gz_njDXFCSU-webm/index.m3u8"
+    },
+    {
+      "id": "a/5oJCPcjeku8-webm",
+      "title": "Open Shut Them + More | Kids Opposites Song | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-018",
+      "repo": "brclio-sss-018",
+      "playback_url": "https://brclio-sss-018.pages.dev/a/5oJCPcjeku8-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-018.pages.dev/a/5oJCPcjeku8-webm/index.m3u8",
+      "gateway_path": "/s018/a/5oJCPcjeku8-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/5oJCPcjeku8-webm/index.m3u8"
     },
     {
       "id": "a/hGakU7jeWGA-webm",
@@ -13653,6 +13728,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-022/blob/20ef7bdd6473219265a9c1dfb14ea2555a1263f2/public/a/2xk8eO1m_eM-webm/index.m3u8"
+    },
+    {
+      "id": "a/CG8F-6dZk8k-webm",
+      "title": "The Bath Song + More | Songs for Kids! | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-018",
+      "repo": "brclio-sss-018",
+      "playback_url": "https://brclio-sss-018.pages.dev/a/CG8F-6dZk8k-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-018.pages.dev/a/CG8F-6dZk8k-webm/index.m3u8",
+      "gateway_path": "/s018/a/CG8F-6dZk8k-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/CG8F-6dZk8k-webm/index.m3u8"
     },
     {
       "id": "a/i8tgIVkvQ48-webm",
@@ -14525,6 +14615,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-019/blob/9cc6b622bce9ec824c3dc4102e6fcf5c8e46b2e8/public/a/F7t8ElO97yk-webm/index.m3u8"
     },
     {
+      "id": "a/1dUJVrEopYE-webm",
+      "title": "We All Fall Down + More | Circle-Time Songs for Preschool | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-018",
+      "repo": "brclio-sss-018",
+      "playback_url": "https://brclio-sss-018.pages.dev/a/1dUJVrEopYE-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-018.pages.dev/a/1dUJVrEopYE-webm/index.m3u8",
+      "gateway_path": "/s018/a/1dUJVrEopYE-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/1dUJVrEopYE-webm/index.m3u8"
+    },
+    {
       "id": "a/sJq7tFYmQyc-webm",
       "title": "We Wish You a Merry Christmas + More | Christmas Songs for Kids | Super Simple Songs",
       "category": "长篇合集",
@@ -14810,6 +14915,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-022/blob/20ef7bdd6473219265a9c1dfb14ea2555a1263f2/public/a/ja-YIat4JOQ-webm/index.m3u8"
     },
     {
+      "id": "a/RedcuuQPmhY-webm",
+      "title": "Yes, I Can! + More | Kids Songs | Nursery Rhymes | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-018",
+      "repo": "brclio-sss-018",
+      "playback_url": "https://brclio-sss-018.pages.dev/a/RedcuuQPmhY-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-018.pages.dev/a/RedcuuQPmhY-webm/index.m3u8",
+      "gateway_path": "/s018/a/RedcuuQPmhY-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/RedcuuQPmhY-webm/index.m3u8"
+    },
+    {
       "id": "a/P0C1_bOhPV4-webm",
       "title": "🌈 Colorful Compilation | Get Ready For Back To School With Super Simple Songs | 1 Hour of Music",
       "category": "长篇合集",
@@ -14919,62 +15039,6 @@
       "category": "直播与回放",
       "source_format": "m4a",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/Qy3Pl2K-igg-m4a/file.m4a"
-    },
-    {
-      "id": "a/VTmmoaO2M_U-webm",
-      "title": "Five Little Monkeys | + More Super Simple Songs & Nursery Rhymes",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/VTmmoaO2M_U-webm/index.m3u8"
-    },
-    {
-      "id": "a/J1X3t5ErqfM-webm",
-      "title": "How's The Weather? + More | Kids Songs | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/J1X3t5ErqfM-webm/index.m3u8"
-    },
-    {
-      "id": "a/eL_fl1Ebt7c-webm",
-      "title": "Let's Go To The Zoo | + More Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/eL_fl1Ebt7c-webm/index.m3u8"
-    },
-    {
-      "id": "a/agFzFL_HL3Y-webm",
-      "title": "My Teddy Bear + More | Kids Songs & Nursery Rhymes | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/agFzFL_HL3Y-webm/index.m3u8"
-    },
-    {
-      "id": "a/5oJCPcjeku8-webm",
-      "title": "Open Shut Them + More | Kids Opposites Song | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/5oJCPcjeku8-webm/index.m3u8"
-    },
-    {
-      "id": "a/CG8F-6dZk8k-webm",
-      "title": "The Bath Song + More | Songs for Kids! | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/CG8F-6dZk8k-webm/index.m3u8"
-    },
-    {
-      "id": "a/1dUJVrEopYE-webm",
-      "title": "We All Fall Down + More | Circle-Time Songs for Preschool | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/1dUJVrEopYE-webm/index.m3u8"
-    },
-    {
-      "id": "a/RedcuuQPmhY-webm",
-      "title": "Yes, I Can! + More | Kids Songs | Nursery Rhymes | Super Simple Songs",
-      "category": "长篇合集",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-018/blob/a154eb67c4e97a9ee47cd686090bba7db8b00e07/public/a/RedcuuQPmhY-webm/index.m3u8"
     }
   ]
 }
