@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "count": 999,
+  "count": 1006,
   "total_count": 1006,
-  "pending_count": 7,
+  "pending_count": 0,
   "items": [
     {
       "id": "a/hZcahsDm240-webm",
@@ -5420,6 +5420,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-009/blob/c07e839865ab1b9a6aaf5683f5952638a77301d7/public/a/PAfLsAfTWRQ-webm/index.m3u8"
     },
     {
+      "id": "a/9pvd6YdoXc4-webm",
+      "title": "Caitie's Classroom Live - A Snowy Adventure!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-012",
+      "repo": "brclio-sss-012",
+      "playback_url": "https://brclio-sss-012.pages.dev/a/9pvd6YdoXc4-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-012.pages.dev/a/9pvd6YdoXc4-webm/index.m3u8",
+      "gateway_path": "/s012/a/9pvd6YdoXc4-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/9pvd6YdoXc4-webm/index.m3u8"
+    },
+    {
       "id": "a/ncDdyeeHty0-webm",
       "title": "Caitie's Classroom Live - Animals!",
       "category": "直播与回放",
@@ -5433,6 +5448,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-011/blob/707514dd0186be9cff0cfeb657a67b327cf8ae03/public/a/ncDdyeeHty0-webm/index.m3u8"
+    },
+    {
+      "id": "a/dRZNHSOmVZk-webm",
+      "title": "Caitie's Classroom Live - Baby Shark!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-012",
+      "repo": "brclio-sss-012",
+      "playback_url": "https://brclio-sss-012.pages.dev/a/dRZNHSOmVZk-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-012.pages.dev/a/dRZNHSOmVZk-webm/index.m3u8",
+      "gateway_path": "/s012/a/dRZNHSOmVZk-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/dRZNHSOmVZk-webm/index.m3u8"
     },
     {
       "id": "a/ksAc4VHkhPY-m4a",
@@ -5463,6 +5493,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-010/blob/39e17cdcab354bc400f7043994ac80d8a66b509e/public/a/8NlWoEUw3n8-webm/index.m3u8"
+    },
+    {
+      "id": "a/LCDQf3o4LMc-m4a",
+      "title": "Caitie's Classroom Live - Brush! Brush! Brush!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-012",
+      "repo": "brclio-sss-012",
+      "playback_url": "https://brclio-sss-012.pages.dev/a/LCDQf3o4LMc-m4a/index.m3u8",
+      "pages_url": "https://brclio-sss-012.pages.dev/a/LCDQf3o4LMc-m4a/index.m3u8",
+      "gateway_path": "/s012/a/LCDQf3o4LMc-m4a/index.m3u8",
+      "source_format": "m4a",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/LCDQf3o4LMc-m4a/index.m3u8"
     },
     {
       "id": "a/Y_6etIwU9Wo-webm",
@@ -5540,6 +5585,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-009/blob/c07e839865ab1b9a6aaf5683f5952638a77301d7/public/a/MbKxYtmLmY4-webm/index.m3u8"
     },
     {
+      "id": "a/Ku4dUVQV4Nw-webm",
+      "title": "Caitie's Classroom Live - Counting With Caitie!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-012",
+      "repo": "brclio-sss-012",
+      "playback_url": "https://brclio-sss-012.pages.dev/a/Ku4dUVQV4Nw-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-012.pages.dev/a/Ku4dUVQV4Nw-webm/index.m3u8",
+      "gateway_path": "/s012/a/Ku4dUVQV4Nw-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/Ku4dUVQV4Nw-webm/index.m3u8"
+    },
+    {
       "id": "a/IChDopWER90-webm",
       "title": "Caitie's Classroom Live - Creepy Crawly BUGS!",
       "category": "直播与回放",
@@ -5555,6 +5615,21 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-011/blob/707514dd0186be9cff0cfeb657a67b327cf8ae03/public/a/IChDopWER90-webm/index.m3u8"
     },
     {
+      "id": "a/AG_k1164kRk-webm",
+      "title": "Caitie's Classroom Live - Dinosaurs!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-012",
+      "repo": "brclio-sss-012",
+      "playback_url": "https://brclio-sss-012.pages.dev/a/AG_k1164kRk-webm/index.m3u8",
+      "pages_url": "https://brclio-sss-012.pages.dev/a/AG_k1164kRk-webm/index.m3u8",
+      "gateway_path": "/s012/a/AG_k1164kRk-webm/index.m3u8",
+      "source_format": "webm",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/AG_k1164kRk-webm/index.m3u8"
+    },
+    {
       "id": "a/GIMnnD14kKM-webm",
       "title": "Caitie's Classroom Live - Friends!",
       "category": "直播与回放",
@@ -5568,6 +5643,21 @@
       "source_format": "webm",
       "mime_type": "application/vnd.apple.mpegurl",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-010/blob/39e17cdcab354bc400f7043994ac80d8a66b509e/public/a/GIMnnD14kKM-webm/index.m3u8"
+    },
+    {
+      "id": "a/pbW-ijqedlo-m4a",
+      "title": "Caitie's Classroom Live - Getting Ready!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "hls",
+      "project": "brclio-sss-012",
+      "repo": "brclio-sss-012",
+      "playback_url": "https://brclio-sss-012.pages.dev/a/pbW-ijqedlo-m4a/index.m3u8",
+      "pages_url": "https://brclio-sss-012.pages.dev/a/pbW-ijqedlo-m4a/index.m3u8",
+      "gateway_path": "/s012/a/pbW-ijqedlo-m4a/index.m3u8",
+      "source_format": "m4a",
+      "mime_type": "application/vnd.apple.mpegurl",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/pbW-ijqedlo-m4a/index.m3u8"
     },
     {
       "id": "a/A0PV0eOLJuE-webm",
@@ -5688,6 +5778,21 @@
       "source_format": "webm",
       "mime_type": "audio/webm",
       "github_file_url": "https://github.com/BrclioData/brclio-sss-013/blob/e274b37dc6b2b86e387dbe5c00eca79d23abe198/public/a/nsSVO6EEyfs-webm/file.webm"
+    },
+    {
+      "id": "a/Qy3Pl2K-igg-m4a",
+      "title": "Join our live Q&A With Caitie!",
+      "category": "直播与回放",
+      "media_type": "audio",
+      "format": "m4a",
+      "project": "brclio-sss-012",
+      "repo": "brclio-sss-012",
+      "playback_url": "https://brclio-sss-012.pages.dev/a/Qy3Pl2K-igg-m4a/file.m4a",
+      "pages_url": "https://brclio-sss-012.pages.dev/a/Qy3Pl2K-igg-m4a/file.m4a",
+      "gateway_path": "/s012/a/Qy3Pl2K-igg-m4a/file.m4a",
+      "source_format": "m4a",
+      "mime_type": "audio/mp4",
+      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/Qy3Pl2K-igg-m4a/file.m4a"
     },
     {
       "id": "a/hts1LHcHCvA-webm",
@@ -14990,55 +15095,5 @@
       "github_file_url": "https://github.com/BrclioData/brclio-sss-019/blob/9cc6b622bce9ec824c3dc4102e6fcf5c8e46b2e8/public/a/oi12K9uAd98-webm/index.m3u8"
     }
   ],
-  "pending": [
-    {
-      "id": "a/9pvd6YdoXc4-webm",
-      "title": "Caitie's Classroom Live - A Snowy Adventure!",
-      "category": "直播与回放",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/9pvd6YdoXc4-webm/index.m3u8"
-    },
-    {
-      "id": "a/dRZNHSOmVZk-webm",
-      "title": "Caitie's Classroom Live - Baby Shark!",
-      "category": "直播与回放",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/dRZNHSOmVZk-webm/index.m3u8"
-    },
-    {
-      "id": "a/LCDQf3o4LMc-m4a",
-      "title": "Caitie's Classroom Live - Brush! Brush! Brush!",
-      "category": "直播与回放",
-      "source_format": "m4a",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/LCDQf3o4LMc-m4a/index.m3u8"
-    },
-    {
-      "id": "a/Ku4dUVQV4Nw-webm",
-      "title": "Caitie's Classroom Live - Counting With Caitie!",
-      "category": "直播与回放",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/Ku4dUVQV4Nw-webm/index.m3u8"
-    },
-    {
-      "id": "a/AG_k1164kRk-webm",
-      "title": "Caitie's Classroom Live - Dinosaurs!",
-      "category": "直播与回放",
-      "source_format": "webm",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/AG_k1164kRk-webm/index.m3u8"
-    },
-    {
-      "id": "a/pbW-ijqedlo-m4a",
-      "title": "Caitie's Classroom Live - Getting Ready!",
-      "category": "直播与回放",
-      "source_format": "m4a",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/pbW-ijqedlo-m4a/index.m3u8"
-    },
-    {
-      "id": "a/Qy3Pl2K-igg-m4a",
-      "title": "Join our live Q&A With Caitie!",
-      "category": "直播与回放",
-      "source_format": "m4a",
-      "github_file_url": "https://github.com/BrclioData/brclio-sss-012/blob/905ec7d5c45634c0764946fbebac01b3ea38a3e6/public/a/Qy3Pl2K-igg-m4a/file.m4a"
-    }
-  ]
+  "pending": []
 }
