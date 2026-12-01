@@ -1,5 +1,5 @@
 {
-  "count": 1870,
+  "count": 1879,
   "total_count": 2007,
   "items": [
     {
@@ -22441,6 +22441,114 @@
       "playback_url": "https://brclio-sss-039.pages.dev/v/EAx6VZteAwQ/index.m3u8",
       "pages_url": "https://brclio-sss-039.pages.dev/v/EAx6VZteAwQ/index.m3u8",
       "gateway_path": "/s039/v/EAx6VZteAwQ/index.m3u8"
+    },
+    {
+      "id": "v/-uhOONQ3B84",
+      "title": "Five Little Elves | + More Christmas Songs for Kids | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-040",
+      "repo": "brclio-sss-040",
+      "playback_url": "https://brclio-sss-040.pages.dev/v/-uhOONQ3B84/index.m3u8",
+      "pages_url": "https://brclio-sss-040.pages.dev/v/-uhOONQ3B84/index.m3u8",
+      "gateway_path": "/s040/v/-uhOONQ3B84/index.m3u8"
+    },
+    {
+      "id": "v/MbbxNHSnuPU",
+      "title": "Let's Count To 100 with Finny The Shark | 40 Minutes of Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-040",
+      "repo": "brclio-sss-040",
+      "playback_url": "https://brclio-sss-040.pages.dev/v/MbbxNHSnuPU/index.m3u8",
+      "pages_url": "https://brclio-sss-040.pages.dev/v/MbbxNHSnuPU/index.m3u8",
+      "gateway_path": "/s040/v/MbbxNHSnuPU/index.m3u8"
+    },
+    {
+      "id": "v/EXP1GvjiIdM",
+      "title": "Best Kids' Songs From Super Simple Songs | Best of 2020",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-040",
+      "repo": "brclio-sss-040",
+      "playback_url": "https://brclio-sss-040.pages.dev/v/EXP1GvjiIdM/index.m3u8",
+      "pages_url": "https://brclio-sss-040.pages.dev/v/EXP1GvjiIdM/index.m3u8",
+      "gateway_path": "/s040/v/EXP1GvjiIdM/index.m3u8"
+    },
+    {
+      "id": "v/A5gwWI8MnC4",
+      "title": "Three Little Kittens | + More Nursery Rhymes & Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-040",
+      "repo": "brclio-sss-040",
+      "playback_url": "https://brclio-sss-040.pages.dev/v/A5gwWI8MnC4/index.m3u8",
+      "pages_url": "https://brclio-sss-040.pages.dev/v/A5gwWI8MnC4/index.m3u8",
+      "gateway_path": "/s040/v/A5gwWI8MnC4/index.m3u8"
+    },
+    {
+      "id": "v/kYKvQ5qi55Y",
+      "title": "The Wheels On The Bus with Mr. Monkey! | And More Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-040",
+      "repo": "brclio-sss-040",
+      "playback_url": "https://brclio-sss-040.pages.dev/v/kYKvQ5qi55Y/index.m3u8",
+      "pages_url": "https://brclio-sss-040.pages.dev/v/kYKvQ5qi55Y/index.m3u8",
+      "gateway_path": "/s040/v/kYKvQ5qi55Y/index.m3u8"
+    },
+    {
+      "id": "v/YCpWaO6_-gA",
+      "title": "The Alphabet Swing And More Kids Songs | 1 Hour of Educational Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-040",
+      "repo": "brclio-sss-040",
+      "playback_url": "https://brclio-sss-040.pages.dev/v/YCpWaO6_-gA/index.m3u8",
+      "pages_url": "https://brclio-sss-040.pages.dev/v/YCpWaO6_-gA/index.m3u8",
+      "gateway_path": "/s040/v/YCpWaO6_-gA/index.m3u8"
+    },
+    {
+      "id": "v/ZX8QGC8nYBs",
+      "title": "Red Light, Green Light with Carl's Car Wash | PLUS More Kids Songs! | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-040",
+      "repo": "brclio-sss-040",
+      "playback_url": "https://brclio-sss-040.pages.dev/v/ZX8QGC8nYBs/index.m3u8",
+      "pages_url": "https://brclio-sss-040.pages.dev/v/ZX8QGC8nYBs/index.m3u8",
+      "gateway_path": "/s040/v/ZX8QGC8nYBs/index.m3u8"
+    },
+    {
+      "id": "v/jvl01sRamYk",
+      "title": "Learn The Months With The Months Chant! And More Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-040",
+      "repo": "brclio-sss-040",
+      "playback_url": "https://brclio-sss-040.pages.dev/v/jvl01sRamYk/index.m3u8",
+      "pages_url": "https://brclio-sss-040.pages.dev/v/jvl01sRamYk/index.m3u8",
+      "gateway_path": "/s040/v/jvl01sRamYk/index.m3u8"
+    },
+    {
+      "id": "v/55ikQLgi-9Q",
+      "title": "As Quiet As A Mouse | + More Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-040",
+      "repo": "brclio-sss-040",
+      "playback_url": "https://brclio-sss-040.pages.dev/v/55ikQLgi-9Q/index.m3u8",
+      "pages_url": "https://brclio-sss-040.pages.dev/v/55ikQLgi-9Q/index.m3u8",
+      "gateway_path": "/s040/v/55ikQLgi-9Q/index.m3u8"
     }
   ]
 }
