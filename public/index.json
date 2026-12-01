@@ -1,5 +1,5 @@
 {
-  "count": 1930,
+  "count": 1937,
   "total_count": 2007,
   "items": [
     {
@@ -23161,6 +23161,90 @@
       "playback_url": "https://brclio-sss-046.pages.dev/v/-5lF306JuYg/index.m3u8",
       "pages_url": "https://brclio-sss-046.pages.dev/v/-5lF306JuYg/index.m3u8",
       "gateway_path": "/s046/v/-5lF306JuYg/index.m3u8"
+    },
+    {
+      "id": "v/Jg9ciJZK7cw",
+      "title": "We're Going To The Pumpkin Patch + More | Kids Halloween Music | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-047",
+      "repo": "brclio-sss-047",
+      "playback_url": "https://brclio-sss-047.pages.dev/v/Jg9ciJZK7cw/index.m3u8",
+      "pages_url": "https://brclio-sss-047.pages.dev/v/Jg9ciJZK7cw/index.m3u8",
+      "gateway_path": "/s047/v/Jg9ciJZK7cw/index.m3u8"
+    },
+    {
+      "id": "v/rJC-DcTrcxE",
+      "title": "I Spy + More | Best of Halloween | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-047",
+      "repo": "brclio-sss-047",
+      "playback_url": "https://brclio-sss-047.pages.dev/v/rJC-DcTrcxE/index.m3u8",
+      "pages_url": "https://brclio-sss-047.pages.dev/v/rJC-DcTrcxE/index.m3u8",
+      "gateway_path": "/s047/v/rJC-DcTrcxE/index.m3u8"
+    },
+    {
+      "id": "v/7Kw38BHw33U",
+      "title": "The Creepy Crawly Spider + More | Kids Halloween Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-047",
+      "repo": "brclio-sss-047",
+      "playback_url": "https://brclio-sss-047.pages.dev/v/7Kw38BHw33U/index.m3u8",
+      "pages_url": "https://brclio-sss-047.pages.dev/v/7Kw38BHw33U/index.m3u8",
+      "gateway_path": "/s047/v/7Kw38BHw33U/index.m3u8"
+    },
+    {
+      "id": "v/aGaJ4CryS7g",
+      "title": "Super Simple Thank You + More | Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-047",
+      "repo": "brclio-sss-047",
+      "playback_url": "https://brclio-sss-047.pages.dev/v/aGaJ4CryS7g/index.m3u8",
+      "pages_url": "https://brclio-sss-047.pages.dev/v/aGaJ4CryS7g/index.m3u8",
+      "gateway_path": "/s047/v/aGaJ4CryS7g/index.m3u8"
+    },
+    {
+      "id": "v/KZ6cxq0opJE",
+      "title": "Peekaboo Thank You + More | Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-047",
+      "repo": "brclio-sss-047",
+      "playback_url": "https://brclio-sss-047.pages.dev/v/KZ6cxq0opJE/index.m3u8",
+      "pages_url": "https://brclio-sss-047.pages.dev/v/KZ6cxq0opJE/index.m3u8",
+      "gateway_path": "/s047/v/KZ6cxq0opJE/index.m3u8"
+    },
+    {
+      "id": "v/7xdUgzQvTKY",
+      "title": "Merry Christmas from Super Simple! | Kids Songs | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-047",
+      "repo": "brclio-sss-047",
+      "playback_url": "https://brclio-sss-047.pages.dev/v/7xdUgzQvTKY/index.m3u8",
+      "pages_url": "https://brclio-sss-047.pages.dev/v/7xdUgzQvTKY/index.m3u8",
+      "gateway_path": "/s047/v/7xdUgzQvTKY/index.m3u8"
+    },
+    {
+      "id": "v/KQkqDGmA-jc",
+      "title": "Best of 2023! | Kids Music | Super Simple Songs",
+      "category": "长篇合集",
+      "media_type": "video",
+      "format": "hls",
+      "project": "brclio-sss-047",
+      "repo": "brclio-sss-047",
+      "playback_url": "https://brclio-sss-047.pages.dev/v/KQkqDGmA-jc/index.m3u8",
+      "pages_url": "https://brclio-sss-047.pages.dev/v/KQkqDGmA-jc/index.m3u8",
+      "gateway_path": "/s047/v/KQkqDGmA-jc/index.m3u8"
     }
   ]
 }
