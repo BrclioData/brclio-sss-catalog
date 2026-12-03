@@ -2,7 +2,7 @@
 
 当前目录收录 2007 个已验证的播放入口，分布在 58 个媒体仓库中。
 
-中央目录由 Cloudflare Pages 项目 `brclio-sss-catalog-git` 跟踪本仓库的 `main` 分支。推送到 `main` 后，Cloudflare 会自动发布 `public/`。[打开目录首页](https://brclio-sss-catalog-git.pages.dev/) · [音视频 JSON](https://brclio-sss-catalog-git.pages.dev/index.json) · [纯音频目录](https://brclio-sss-catalog-git.pages.dev/audio/) · [播放器导入用音频 JSON](https://brclio-sss-catalog-git.pages.dev/audio.json)
+中央目录由 Cloudflare Pages 项目 `brclio-sss-catalog-git` 跟踪本仓库的 `main` 分支。推送到 `main` 后，Cloudflare 会自动发布 `public/`。[打开目录首页](https://59.media.bornforthis.cn/) · [音视频 JSON](https://59.media.bornforthis.cn/index.json) · [纯音频目录](https://59.media.bornforthis.cn/audio/) · [播放器导入用音频 JSON](https://59.media.bornforthis.cn/audio.json)
 
 | 文件 | 内容 |
 | --- | --- |
@@ -21,14 +21,14 @@
 
 ## 两份精选儿歌清单
 
-[儿歌音乐网页](https://brclio-sss-catalog-git.pages.dev/songs-audio/) · [儿歌音乐 JSON](https://brclio-sss-catalog-git.pages.dev/songs-audio.json) · [儿歌视频网页](https://brclio-sss-catalog-git.pages.dev/songs-video/) · [儿歌视频 JSON](https://brclio-sss-catalog-git.pages.dev/songs-video.json)
+[儿歌音乐网页](https://59.media.bornforthis.cn/songs-audio/) · [儿歌音乐 JSON](https://59.media.bornforthis.cn/songs-audio.json) · [儿歌视频网页](https://59.media.bornforthis.cn/songs-video/) · [儿歌视频 JSON](https://59.media.bornforthis.cn/songs-video.json)
 
 两份 JSON 按作品各保留一个可播放版本。用 `work_id` 配对同一作品的音频和视频，用 `playback_url` 播放。
 `song_type` 为 `single` 的是完整单曲，为 `compilation` 的是儿歌串烧或连续歌集。收录范围包括完整的儿歌演唱、节奏童谣和可跟唱的卡拉 OK 版本。故事与课堂节目、歌曲节选和助眠背景配乐留在完整资料库。
 
 ## 播放链接
 
-公开索引中的 `playback_url` 是当前播放链接。完成自定义域名校验的条目使用该域名，其余条目使用对应的 Pages 地址。`pages_url` 始终保留媒体分片项目的完整原始播放地址。`gateway_path` 是目录网页同源使用的相对入口，如 `/s001/v/作品编号/file.mp4`。HLS 条目的入口为 `index.m3u8`。
+公开索引中的 `playback_url` 是当前播放链接。完成自定义域名校验的条目使用该域名，其余条目使用对应的 Pages 地址。`pages_url` 保留媒体分片项目的原始播放地址。`gateway_path` 可拼接到中央目录域名，如 `/s001/v/作品编号/file.mp4`。HLS 条目的入口为 `index.m3u8`。
 
 ## 批量导入音频
 
@@ -38,13 +38,6 @@
 
 浏览器和 Node.js 可以直接用 `fetch` 读取 JSON。Python 后端使用 `urllib` 时，请将 HTTP 请求头 `User-Agent` 设为播放器自己的名称和版本，例如 `BrclioPlayer/1.0`。Cloudflare 会对默认的 `Python-urllib` 客户端返回 HTTP 403。
 
-## 切换自定义域名
+## 自定义域名
 
-将域名绑定到中央目录的 Cloudflare Pages 项目并等待 DNS 和 HTTPS 生效后，在本地媒体工作区运行以下两条命令。请把示例域名替换为已绑定的域名。
-
-```sh
-python3 部署工具/switch_domain.py https://media.example.com
-python3 部署工具/catalog.py
-```
-
-第一条命令逐项验证新入口，再更新本地 CSV 和 Markdown。第二条命令将新的当前播放链接发布到中央目录，并从 Pages 域名和自定义域名读取公开索引核对结果。
+[媒体域名映射](./媒体域名.json) 记录 58 个媒体项目和中央目录的绑定关系。中央目录的原有分仓路径会跳转到对应媒体域名。

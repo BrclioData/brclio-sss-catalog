@@ -1,0 +1,358 @@
+{
+  "catalog": {
+    "repo": "brclio-sss-catalog",
+    "project": "brclio-sss-catalog-git",
+    "pages_url": "https://brclio-sss-catalog-git.pages.dev",
+    "origin": "https://59.media.bornforthis.cn"
+  },
+  "shards": {
+    "brclio-sss-001": {
+      "repo": "brclio-sss-001",
+      "project": "brclio-sss-001-git",
+      "pages_url": "https://brclio-sss-001-git.pages.dev",
+      "origin": "https://1.media.bornforthis.cn"
+    },
+    "brclio-sss-002": {
+      "repo": "brclio-sss-002",
+      "project": "brclio-sss-002-git",
+      "pages_url": "https://brclio-sss-002-git.pages.dev",
+      "origin": "https://2.media.bornforthis.cn"
+    },
+    "brclio-sss-003": {
+      "repo": "brclio-sss-003",
+      "project": "brclio-sss-003-git",
+      "pages_url": "https://brclio-sss-003-git.pages.dev",
+      "origin": "https://3.media.bornforthis.cn"
+    },
+    "brclio-sss-004": {
+      "repo": "brclio-sss-004",
+      "project": "brclio-sss-004",
+      "pages_url": "https://brclio-sss-004-d4u.pages.dev",
+      "origin": "https://4.media.bornforthis.cn"
+    },
+    "brclio-sss-005": {
+      "repo": "brclio-sss-005",
+      "project": "brclio-sss-005",
+      "pages_url": "https://brclio-sss-005-bmj.pages.dev",
+      "origin": "https://5.media.bornforthis.cn"
+    },
+    "brclio-sss-006": {
+      "repo": "brclio-sss-006",
+      "project": "brclio-sss-006",
+      "pages_url": "https://brclio-sss-006-82e.pages.dev",
+      "origin": "https://6.media.bornforthis.cn"
+    },
+    "brclio-sss-007": {
+      "repo": "brclio-sss-007",
+      "project": "brclio-sss-007",
+      "pages_url": "https://brclio-sss-007-b6n.pages.dev",
+      "origin": "https://7.media.bornforthis.cn"
+    },
+    "brclio-sss-008": {
+      "repo": "brclio-sss-008",
+      "project": "brclio-sss-008",
+      "pages_url": "https://brclio-sss-008-aaz.pages.dev",
+      "origin": "https://8.media.bornforthis.cn"
+    },
+    "brclio-sss-009": {
+      "repo": "brclio-sss-009",
+      "project": "brclio-sss-009",
+      "pages_url": "https://brclio-sss-009-7yn.pages.dev",
+      "origin": "https://9.media.bornforthis.cn"
+    },
+    "brclio-sss-010": {
+      "repo": "brclio-sss-010",
+      "project": "brclio-sss-010",
+      "pages_url": "https://brclio-sss-010-dtn.pages.dev",
+      "origin": "https://10.media.bornforthis.cn"
+    },
+    "brclio-sss-011": {
+      "repo": "brclio-sss-011",
+      "project": "brclio-sss-011",
+      "pages_url": "https://brclio-sss-011-2nl.pages.dev",
+      "origin": "https://11.media.bornforthis.cn"
+    },
+    "brclio-sss-012": {
+      "repo": "brclio-sss-012",
+      "project": "brclio-sss-012",
+      "pages_url": "https://brclio-sss-012.pages.dev",
+      "origin": "https://12.media.bornforthis.cn"
+    },
+    "brclio-sss-013": {
+      "repo": "brclio-sss-013",
+      "project": "brclio-sss-013",
+      "pages_url": "https://brclio-sss-013.pages.dev",
+      "origin": "https://13.media.bornforthis.cn"
+    },
+    "brclio-sss-014": {
+      "repo": "brclio-sss-014",
+      "project": "brclio-sss-014",
+      "pages_url": "https://brclio-sss-014-3eg.pages.dev",
+      "origin": "https://14.media.bornforthis.cn"
+    },
+    "brclio-sss-015": {
+      "repo": "brclio-sss-015",
+      "project": "brclio-sss-015",
+      "pages_url": "https://brclio-sss-015-7xv.pages.dev",
+      "origin": "https://15.media.bornforthis.cn"
+    },
+    "brclio-sss-016": {
+      "repo": "brclio-sss-016",
+      "project": "brclio-sss-016",
+      "pages_url": "https://brclio-sss-016.pages.dev",
+      "origin": "https://16.media.bornforthis.cn"
+    },
+    "brclio-sss-017": {
+      "repo": "brclio-sss-017",
+      "project": "brclio-sss-017",
+      "pages_url": "https://brclio-sss-017.pages.dev",
+      "origin": "https://17.media.bornforthis.cn"
+    },
+    "brclio-sss-018": {
+      "repo": "brclio-sss-018",
+      "project": "brclio-sss-018",
+      "pages_url": "https://brclio-sss-018.pages.dev",
+      "origin": "https://18.media.bornforthis.cn"
+    },
+    "brclio-sss-019": {
+      "repo": "brclio-sss-019",
+      "project": "brclio-sss-019",
+      "pages_url": "https://brclio-sss-019.pages.dev",
+      "origin": "https://19.media.bornforthis.cn"
+    },
+    "brclio-sss-020": {
+      "repo": "brclio-sss-020",
+      "project": "brclio-sss-020",
+      "pages_url": "https://brclio-sss-020.pages.dev",
+      "origin": "https://20.media.bornforthis.cn"
+    },
+    "brclio-sss-021": {
+      "repo": "brclio-sss-021",
+      "project": "brclio-sss-021",
+      "pages_url": "https://brclio-sss-021.pages.dev",
+      "origin": "https://21.media.bornforthis.cn"
+    },
+    "brclio-sss-022": {
+      "repo": "brclio-sss-022",
+      "project": "brclio-sss-022",
+      "pages_url": "https://brclio-sss-022.pages.dev",
+      "origin": "https://22.media.bornforthis.cn"
+    },
+    "brclio-sss-023": {
+      "repo": "brclio-sss-023",
+      "project": "brclio-sss-023",
+      "pages_url": "https://brclio-sss-023.pages.dev",
+      "origin": "https://23.media.bornforthis.cn"
+    },
+    "brclio-sss-024": {
+      "repo": "brclio-sss-024",
+      "project": "brclio-sss-024",
+      "pages_url": "https://brclio-sss-024.pages.dev",
+      "origin": "https://24.media.bornforthis.cn"
+    },
+    "brclio-sss-025": {
+      "repo": "brclio-sss-025",
+      "project": "brclio-sss-025",
+      "pages_url": "https://brclio-sss-025.pages.dev",
+      "origin": "https://25.media.bornforthis.cn"
+    },
+    "brclio-sss-026": {
+      "repo": "brclio-sss-026",
+      "project": "brclio-sss-026",
+      "pages_url": "https://brclio-sss-026.pages.dev",
+      "origin": "https://26.media.bornforthis.cn"
+    },
+    "brclio-sss-027": {
+      "repo": "brclio-sss-027",
+      "project": "brclio-sss-027",
+      "pages_url": "https://brclio-sss-027.pages.dev",
+      "origin": "https://27.media.bornforthis.cn"
+    },
+    "brclio-sss-028": {
+      "repo": "brclio-sss-028",
+      "project": "brclio-sss-028",
+      "pages_url": "https://brclio-sss-028.pages.dev",
+      "origin": "https://28.media.bornforthis.cn"
+    },
+    "brclio-sss-029": {
+      "repo": "brclio-sss-029",
+      "project": "brclio-sss-029",
+      "pages_url": "https://brclio-sss-029.pages.dev",
+      "origin": "https://29.media.bornforthis.cn"
+    },
+    "brclio-sss-030": {
+      "repo": "brclio-sss-030",
+      "project": "brclio-sss-030",
+      "pages_url": "https://brclio-sss-030.pages.dev",
+      "origin": "https://30.media.bornforthis.cn"
+    },
+    "brclio-sss-031": {
+      "repo": "brclio-sss-031",
+      "project": "brclio-sss-031",
+      "pages_url": "https://brclio-sss-031.pages.dev",
+      "origin": "https://31.media.bornforthis.cn"
+    },
+    "brclio-sss-032": {
+      "repo": "brclio-sss-032",
+      "project": "brclio-sss-032",
+      "pages_url": "https://brclio-sss-032.pages.dev",
+      "origin": "https://32.media.bornforthis.cn"
+    },
+    "brclio-sss-033": {
+      "repo": "brclio-sss-033",
+      "project": "brclio-sss-033",
+      "pages_url": "https://brclio-sss-033.pages.dev",
+      "origin": "https://33.media.bornforthis.cn"
+    },
+    "brclio-sss-034": {
+      "repo": "brclio-sss-034",
+      "project": "brclio-sss-034",
+      "pages_url": "https://brclio-sss-034.pages.dev",
+      "origin": "https://34.media.bornforthis.cn"
+    },
+    "brclio-sss-035": {
+      "repo": "brclio-sss-035",
+      "project": "brclio-sss-035",
+      "pages_url": "https://brclio-sss-035.pages.dev",
+      "origin": "https://35.media.bornforthis.cn"
+    },
+    "brclio-sss-036": {
+      "repo": "brclio-sss-036",
+      "project": "brclio-sss-036",
+      "pages_url": "https://brclio-sss-036.pages.dev",
+      "origin": "https://36.media.bornforthis.cn"
+    },
+    "brclio-sss-037": {
+      "repo": "brclio-sss-037",
+      "project": "brclio-sss-037",
+      "pages_url": "https://brclio-sss-037.pages.dev",
+      "origin": "https://37.media.bornforthis.cn"
+    },
+    "brclio-sss-038": {
+      "repo": "brclio-sss-038",
+      "project": "brclio-sss-038",
+      "pages_url": "https://brclio-sss-038.pages.dev",
+      "origin": "https://38.media.bornforthis.cn"
+    },
+    "brclio-sss-039": {
+      "repo": "brclio-sss-039",
+      "project": "brclio-sss-039",
+      "pages_url": "https://brclio-sss-039.pages.dev",
+      "origin": "https://39.media.bornforthis.cn"
+    },
+    "brclio-sss-040": {
+      "repo": "brclio-sss-040",
+      "project": "brclio-sss-040",
+      "pages_url": "https://brclio-sss-040.pages.dev",
+      "origin": "https://40.media.bornforthis.cn"
+    },
+    "brclio-sss-041": {
+      "repo": "brclio-sss-041",
+      "project": "brclio-sss-041",
+      "pages_url": "https://brclio-sss-041.pages.dev",
+      "origin": "https://41.media.bornforthis.cn"
+    },
+    "brclio-sss-042": {
+      "repo": "brclio-sss-042",
+      "project": "brclio-sss-042",
+      "pages_url": "https://brclio-sss-042.pages.dev",
+      "origin": "https://42.media.bornforthis.cn"
+    },
+    "brclio-sss-043": {
+      "repo": "brclio-sss-043",
+      "project": "brclio-sss-043",
+      "pages_url": "https://brclio-sss-043.pages.dev",
+      "origin": "https://43.media.bornforthis.cn"
+    },
+    "brclio-sss-044": {
+      "repo": "brclio-sss-044",
+      "project": "brclio-sss-044",
+      "pages_url": "https://brclio-sss-044.pages.dev",
+      "origin": "https://44.media.bornforthis.cn"
+    },
+    "brclio-sss-045": {
+      "repo": "brclio-sss-045",
+      "project": "brclio-sss-045",
+      "pages_url": "https://brclio-sss-045.pages.dev",
+      "origin": "https://45.media.bornforthis.cn"
+    },
+    "brclio-sss-046": {
+      "repo": "brclio-sss-046",
+      "project": "brclio-sss-046",
+      "pages_url": "https://brclio-sss-046.pages.dev",
+      "origin": "https://46.media.bornforthis.cn"
+    },
+    "brclio-sss-047": {
+      "repo": "brclio-sss-047",
+      "project": "brclio-sss-047",
+      "pages_url": "https://brclio-sss-047.pages.dev",
+      "origin": "https://47.media.bornforthis.cn"
+    },
+    "brclio-sss-048": {
+      "repo": "brclio-sss-048",
+      "project": "brclio-sss-048",
+      "pages_url": "https://brclio-sss-048.pages.dev",
+      "origin": "https://48.media.bornforthis.cn"
+    },
+    "brclio-sss-049": {
+      "repo": "brclio-sss-049",
+      "project": "brclio-sss-049",
+      "pages_url": "https://brclio-sss-049.pages.dev",
+      "origin": "https://49.media.bornforthis.cn"
+    },
+    "brclio-sss-050": {
+      "repo": "brclio-sss-050",
+      "project": "brclio-sss-050",
+      "pages_url": "https://brclio-sss-050.pages.dev",
+      "origin": "https://50.media.bornforthis.cn"
+    },
+    "brclio-sss-051": {
+      "repo": "brclio-sss-051",
+      "project": "brclio-sss-051",
+      "pages_url": "https://brclio-sss-051.pages.dev",
+      "origin": "https://51.media.bornforthis.cn"
+    },
+    "brclio-sss-052": {
+      "repo": "brclio-sss-052",
+      "project": "brclio-sss-052",
+      "pages_url": "https://brclio-sss-052.pages.dev",
+      "origin": "https://52.media.bornforthis.cn"
+    },
+    "brclio-sss-053": {
+      "repo": "brclio-sss-053",
+      "project": "brclio-sss-053",
+      "pages_url": "https://brclio-sss-053.pages.dev",
+      "origin": "https://53.media.bornforthis.cn"
+    },
+    "brclio-sss-054": {
+      "repo": "brclio-sss-054",
+      "project": "brclio-sss-054",
+      "pages_url": "https://brclio-sss-054.pages.dev",
+      "origin": "https://54.media.bornforthis.cn"
+    },
+    "brclio-sss-055": {
+      "repo": "brclio-sss-055",
+      "project": "brclio-sss-055",
+      "pages_url": "https://brclio-sss-055.pages.dev",
+      "origin": "https://55.media.bornforthis.cn"
+    },
+    "brclio-sss-056": {
+      "repo": "brclio-sss-056",
+      "project": "brclio-sss-056",
+      "pages_url": "https://brclio-sss-056.pages.dev",
+      "origin": "https://56.media.bornforthis.cn"
+    },
+    "brclio-sss-057": {
+      "repo": "brclio-sss-057",
+      "project": "brclio-sss-057",
+      "pages_url": "https://brclio-sss-057.pages.dev",
+      "origin": "https://57.media.bornforthis.cn"
+    },
+    "brclio-sss-058": {
+      "repo": "brclio-sss-058",
+      "project": "brclio-sss-058",
+      "pages_url": "https://brclio-sss-058.pages.dev",
+      "origin": "https://58.media.bornforthis.cn"
+    }
+  }
+}
