@@ -6,16 +6,17 @@
   <title>Super Simple Songs 音视频目录</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="./styles.css">
+
 <style>@media(max-width:480px){.app-header .crumb{display:none}}</style></head>
 <body>
-<header class="app-header"><div class="brand"><span class="record" aria-hidden="true"></span>Brclio <span class="crumb">／ 媒体资料库</span></div><nav class="header-actions" aria-label="音频目录"><a class="pill primary" href="/audio/">纯音频目录</a><a class="pill" href="/audio.json" type="application/json">音频 JSON</a></nav></header>
+<header class="app-header"><div class="brand"><span class="record" aria-hidden="true"></span>Brclio <span class="crumb">／ 媒体资料库</span></div><nav class="header-actions" aria-label="完整音频目录"><a class="pill primary" href="/audio/">全部音频</a><a class="pill" href="/audio.json" type="application/json">全部音频 JSON</a></nav></header>
 <main class="app-content">
   <div class="heading"><h1>Super Simple Songs 音视频目录</h1><p>1,001 个视频 · 1,006 个音频 · 13 个分类</p></div>
-  <div class="workspace">
+  <nav class="collection-import" aria-label="精选儿歌" style="margin-bottom:1.5rem"><a class="pill primary" href="/songs-audio/">儿歌音乐</a><a class="pill primary" href="/songs-video/">儿歌视频</a></nav><div class="workspace">
     <aside aria-label="媒体筛选">
       <label class="filter-label" for="query">查找媒体</label>
       <input id="query" type="search" placeholder="搜索标题、分类、仓库" autocomplete="off">
-      <h2 class="filter-label">媒体类型</h2><div class="type-filters" id="types"></div>
+      <h2 class="filter-label" id="filter-title">媒体类型</h2><div class="type-filters" id="types" role="group" aria-labelledby="filter-title"></div>
       <label class="filter-label" for="category">内容分类</label><select id="category"><option value="">全部分类</option><option value="Shorts 短片">Shorts 短片</option><option value="交通与出行">交通与出行</option><option value="动物与自然">动物与自然</option><option value="字母数字与认知">字母数字与认知</option><option value="官方合作作品">官方合作作品</option><option value="律动与身体">律动与身体</option><option value="教学与频道特辑">教学与频道特辑</option><option value="晚安与摇篮曲">晚安与摇篮曲</option><option value="生活与习惯">生活与习惯</option><option value="直播与回放">直播与回放</option><option value="经典儿歌与童谣">经典儿歌与童谣</option><option value="节日与庆祝">节日与庆祝</option><option value="长篇合集">长篇合集</option></select>
     </aside>
     <section class="library" aria-label="媒体目录">

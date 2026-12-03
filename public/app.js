@@ -1,9 +1,13 @@
 'use strict';
 const byId = id => document.getElementById(id);
 const entries = JSON.parse(byId('catalog-data').textContent);
-const basename = './assets/hls-1.6.13.light.min.js';
+const playerLibrary = new URL('assets/hls-1.6.13.light.min.js', document.currentScript.src).href;
+const collection = document.body.dataset.collection;
+const songLabels = {single: '单曲', compilation: '歌曲合集'};
+const choices = collection ? [['', '全部'], ...Object.entries(songLabels)] : [['', '全部'], ['视频', '视频'], ['音频', '音频']];
+const filterField = collection ? 'song_type' : 'type';
 const pageSize = 40;
-let selectedType = '', page = 0, activeHls, libPromise, playerId = 0, noticeTimer;
+let selectedFilter = '', page = 0, activeHls, libPromise, playerId = 0, noticeTimer;
 
 function element(tag, value, className) {
   const node = document.createElement(tag);
@@ -29,7 +33,7 @@ function notice(message) {
   clearTimeout(noticeTimer);
   noticeTimer = setTimeout(() => { byId('notice').textContent = ''; }, 2400);
 }
-async function copyLink(url, button) {
+async function copyLink(url, button, prompt = '复制播放链接') {
   const value = new URL(url, document.baseURI).href;
   try {
     await navigator.clipboard.writeText(value);
@@ -37,7 +41,7 @@ async function copyLink(url, button) {
     button.textContent = '已复制';
     setTimeout(() => { button.textContent = old; }, 1600);
   } catch {
-    window.prompt('复制播放链接', value);
+    window.prompt(prompt, value);
   }
 }
 function copyButton(url) {
@@ -47,7 +51,7 @@ function loadHls() {
   if (!libPromise) {
     libPromise = new Promise((resolve, reject) => {
       const script = element('script');
-      script.src = basename;
+      script.src = playerLibrary;
       script.onload = () => resolve(window.Hls);
       script.onerror = () => { libPromise = null; reject(Error('无法加载 HLS 播放器。')); };
       document.head.append(script);
@@ -72,7 +76,7 @@ function openPlayer(row) {
   media.preload = 'metadata';
   byId('screen').append(media);
   byId('player-title').textContent = row.title;
-  byId('player-meta').textContent = [row.category, row.type, row.mode, row.repo].filter(Boolean).join(' · ');
+  byId('player-meta').textContent = [row.category, songLabels[row.song_type], row.type, row.mode, row.repo].filter(Boolean).join(' · ');
   const links = [link('打开播放链接 ↗', row.url), copyButton(row.url)];
   if (row.project_url) links.push(link('项目首页 ↗', row.project_url));
   if (row.repo_url) links.push(link('GitHub ↗', row.repo_url));
@@ -111,7 +115,7 @@ function item(row) {
   const block = element('article', undefined, 'media-row');
   const content = element('div');
   const metadata = element('div', undefined, 'metadata');
-  metadata.append(element('span', row.type, 'kind' + (row.type === '音频' ? ' audio' : '')),
+  metadata.append(element('span', songLabels[row.song_type] || row.type, 'kind' + (row.type === '音频' ? ' audio' : '')),
     element('span', row.category + ' · ' + row.mode, 'meta'));
   content.append(metadata, action(row.title, () => openPlayer(row), 'row-title'));
   const buttons = element('div', undefined, 'floor');
@@ -123,12 +127,12 @@ function render() {
   const category = byId('category').value;
   const terms = byId('query').value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   const matching = entries.filter(row => (!category || row.category === category) && terms.every(term =>
-    [row.title, row.category, row.repo, row.source, row.mode].some(value => value && value.toLocaleLowerCase().includes(term))));
-  const filtered = selectedType ? matching.filter(row => row.type === selectedType) : matching;
-  const typeFilters = ['', '视频', '音频'].map(type => {
-    const button = action('', () => { selectedType = type; page = 0; render(); byId('types').querySelector('[aria-pressed=true]').focus(); }, 'type-filter');
-    button.setAttribute('aria-pressed', String(type === selectedType));
-    button.append(element('span', type || '全部'), element('span', type ? matching.filter(row => row.type === type).length : matching.length));
+    [row.title, row.category, row.repo, row.source, row.mode, songLabels[row.song_type]].some(value => value && value.toLocaleLowerCase().includes(term))));
+  const filtered = selectedFilter ? matching.filter(row => row[filterField] === selectedFilter) : matching;
+  const typeFilters = choices.map(([value, label]) => {
+    const button = action('', () => { selectedFilter = value; page = 0; render(); byId('types').querySelector('[aria-pressed=true]').focus(); }, 'type-filter');
+    button.setAttribute('aria-pressed', String(value === selectedFilter));
+    button.append(element('span', label), element('span', value ? matching.filter(row => row[filterField] === value).length : matching.length));
     return button;
   });
   byId('types').replaceChildren(...typeFilters);
@@ -148,6 +152,11 @@ function render() {
 }
 byId('query').addEventListener('input', () => { page = 0; render(); });
 byId('category').addEventListener('change', () => { page = 0; render(); });
+const copyFeed = byId('copy-feed');
+if (copyFeed) {
+  copyFeed.hidden = false;
+  copyFeed.addEventListener('click', () => copyLink(document.querySelector('link[rel="alternate"][type="application/json"]').href, copyFeed, '复制 JSON 地址'));
+}
 byId('close-player').addEventListener('click', () => byId('player').close());
 byId('player').addEventListener('close', clearPlayer);
 render();

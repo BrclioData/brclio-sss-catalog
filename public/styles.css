@@ -111,6 +111,14 @@ a:hover,button:hover{background-color:#f7ecc1}
 .heading{margin-bottom:clamp(25px,4.5vw,48px)}
 h1{font:700 clamp(1.65rem,4vw,3.15rem)/1.13 Georgia,var(--serif);letter-spacing:-.035em;color:var(--navy);overflow-wrap:anywhere}
 .heading p{margin-top:13px;font-size:.95rem;color:var(--muted)}
+.collection-tools{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-top:20px}
+.collection-tabs,.collection-import{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.collection-tabs{gap:0;border-bottom:1px solid var(--line)}
+.collection-tabs a{padding:7px 13px;border-bottom:3px solid transparent;text-decoration:none;color:var(--muted)}
+.collection-tabs a[aria-current="page"]{border-bottom-color:var(--navy);color:var(--navy);font-weight:700}
+body[data-collection] .type-filters{flex-wrap:wrap}
+body[data-collection] .type-filter{gap:7px}
+@media(max-width:480px){.collection-tools{align-items:flex-start;flex-direction:column}.collection-tabs a,.collection-import .pill{min-height:40px}}
 .workspace{display:grid;grid-template-columns:minmax(190px,240px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
 aside{position:sticky;top:80px;padding:21px 18px 24px;background:var(--paper);border-radius:9px}
 .filter-label{display:block;font-size:.84rem;font-weight:680;color:var(--navy);margin:21px 0 8px}

@@ -4,5 +4,11 @@
 /audio.json
   Access-Control-Allow-Origin: *
   Cache-Control: no-cache
+/songs-audio.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-cache
+/songs-video.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-cache
 /audio/
   Cache-Control: no-cache

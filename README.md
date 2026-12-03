@@ -15,6 +15,16 @@
 | [public/index.json](public/index.json) | 已验证媒体编号、播放地址和统一入口路径 |
 | [public/audio/index.html](public/audio/index.html) | 纯音频目录及在线播放 |
 | [public/audio.json](public/audio.json) | 可供播放器或 AI 批量导入的音频清单 |
+| [儿歌音乐链接.md](儿歌音乐链接.md) | 精选儿歌的音频播放链接 |
+| [儿歌视频链接.md](儿歌视频链接.md) | 精选儿歌的视频播放链接 |
+| [儿歌作品审核.tsv](儿歌作品审核.tsv) | 按作品 ID 保存收录决定及核对依据 |
+
+## 两份精选儿歌清单
+
+[儿歌音乐网页](https://brclio-sss-catalog-git.pages.dev/songs-audio/) · [儿歌音乐 JSON](https://brclio-sss-catalog-git.pages.dev/songs-audio.json) · [儿歌视频网页](https://brclio-sss-catalog-git.pages.dev/songs-video/) · [儿歌视频 JSON](https://brclio-sss-catalog-git.pages.dev/songs-video.json)
+
+两份 JSON 按作品各保留一个可播放版本。用 `work_id` 配对同一作品的音频和视频，用 `playback_url` 播放。
+`song_type` 为 `single` 的是完整单曲，为 `compilation` 的是儿歌串烧或连续歌集。收录范围包括完整的儿歌演唱、节奏童谣和可跟唱的卡拉 OK 版本。故事与课堂节目、歌曲节选和助眠背景配乐留在完整资料库。
 
 ## 播放链接
 
