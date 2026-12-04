@@ -1,10 +1,10 @@
 # GitHub 仓库存储清单
 
-组织 BrclioData。每个仓库的媒体体积上限为 4.2 GB（十进制），每个仓库根目录的 media.json 提供逐文件对应关系。
+BrclioData 的 001 至 058 号媒体仓库及总目录仓库已公开。每个媒体仓库的体积上限为 4.2 GB（十进制），每个仓库根目录的 media.json 提供逐文件对应关系。
 
 [总目录仓库](https://github.com/BrclioData/brclio-sss-catalog) 保存 Markdown 清单、CSV、播放器 JSON 和目录首页。
 
-| 仓库 | 私有仓库地址 | 媒体数 | 媒体字节 | 媒体文件及分片数 | 提交 SHA | 状态 |
+| 仓库 | GitHub 仓库地址 | 媒体数 | 媒体字节 | 媒体文件及分片数 | 提交 SHA | 状态 |
 |---|---|---|---|---|---|---|
 | brclio-sss-001 | [brclio-sss-001](https://github.com/BrclioData/brclio-sss-001) | 10 | 9728628 | 10 | [4f5383ed0eb19809536c6eba564037d09722b83f](https://github.com/BrclioData/brclio-sss-001/commit/4f5383ed0eb19809536c6eba564037d09722b83f) | 媒体及 Git 提交已核验 |
 | brclio-sss-002 | [brclio-sss-002](https://github.com/BrclioData/brclio-sss-002) | 73 | 295329496 | 147 | [3dc19843af5ba222251035b6c88d73a6669fc233](https://github.com/BrclioData/brclio-sss-002/commit/3dc19843af5ba222251035b6c88d73a6669fc233) | 媒体及 Git 提交已核验 |

@@ -1,6 +1,6 @@
 # Cloudflare Pages 部署项目清单
 
-部署账号为 Cleland2018@gmail.com。每个媒体项目对应一个私有仓库。[打开该账号的 Workers 与 Pages 控制台](https://dash.cloudflare.com/f8f21d45f3ac2dbc394c0b50fd776799/workers-and-pages)。
+部署账号为 Cleland2018@gmail.com。001 至 058 号媒体项目分别从对应的公开 GitHub 仓库部署。[打开该账号的 Workers 与 Pages 控制台](https://dash.cloudflare.com/f8f21d45f3ac2dbc394c0b50fd776799/workers-and-pages)。
 
 [总目录项目](https://59.media.bornforthis.cn/) 提供跨仓库搜索，以及自定义域名可沿用的播放路径。
 

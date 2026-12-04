@@ -9,7 +9,7 @@
 | [音视频播放链接清单.md](音视频播放链接清单.md) | 按本地文件核对播放格式、所属项目和链接 |
 | [音视频链接.csv](音视频链接.csv) | 全量音视频清单，可在电子表格中筛选 |
 | [超过100MB的音频.md](超过100MB的音频.md) | 查看大音频的原始大小和已上线的 HLS 地址 |
-| [GitHub仓库存储清单.md](GitHub仓库存储清单.md) | 各私有仓库的容量、媒体数和提交记录 |
+| [GitHub仓库存储清单.md](GitHub仓库存储清单.md) | 各媒体仓库的公开 GitHub 地址、容量、媒体数和提交记录 |
 | [Cloudflare部署项目清单.md](Cloudflare部署项目清单.md) | 项目、生产域名和部署状态 |
 | [public/index.html](public/index.html) | 公开可搜索的音视频目录首页 |
 | [public/index.json](public/index.json) | 已验证媒体编号、播放地址和统一入口路径 |
@@ -34,7 +34,7 @@
 
 `/audio.json` 覆盖 1,006 个音频文件。首次导入时合并 `items` 和 `pending`，按稳定的 `id` 建立全部曲目。仅对 `items` 中的条目启用播放，使用 `items[].playback_url`。再次导入时按同一 `id` 更新，原先待上线的曲目可直接启用。HLS 曲目的播放入口为 M3U8，`mime_type` 为 `application/vnd.apple.mpegurl`。
 
-两组条目的 `github_file_url` 指向私有仓库中已核验提交的音频文件或 HLS 清单。具有该仓库访问权限的用户可打开链接核对归档。待上线曲目保留在 `pending`，`count` 和 `pending_count` 合计等于 `total_count`。
+两组条目的 `github_file_url` 指向已核验提交中的音频文件或 HLS 清单，可直接在公开的 GitHub 仓库中核对归档。待上线曲目保留在 `pending`，`count` 和 `pending_count` 合计等于 `total_count`。
 
 浏览器和 Node.js 可以直接用 `fetch` 读取 JSON。Python 后端使用 `urllib` 时，请将 HTTP 请求头 `User-Agent` 设为播放器自己的名称和版本，例如 `BrclioPlayer/1.0`。Cloudflare 会对默认的 `Python-urllib` 客户端返回 HTTP 403。
 
